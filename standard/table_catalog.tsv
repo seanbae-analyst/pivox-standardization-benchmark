@@ -1,0 +1,625 @@
+system	table	role	base_table	usable_for_analysis	description	note
+ERP_A	CUST_MST	core		Y	고객(거래처) 마스터 (현행 원장)	
+ERP_A	MATL_MST	core		Y	제품(품목) 마스터 (현행 원장)	
+ERP_A	SO_HDR	core		Y	판매주문 헤더 (현행 원장)	
+ERP_A	SO_ITM	core		Y	판매주문 품목 (현행 원장)	
+ERP_A	BILL_DOC	core		Y	청구 문서(인보이스/세금계산서) (현행 원장)	
+ERP_A	VNDR_MST	core		Y	공급업체 마스터 (현행 원장)	
+ERP_A	PO_HDR	core		Y	구매주문 (현행 원장)	
+ERP_A	PLNT_MST	core		Y	플랜트/창고 마스터 (현행 원장)	
+ERP_B	TB_거래처	core		Y	고객(거래처) 마스터 (현행 원장)	
+ERP_B	TB_품목	core		Y	제품(품목) 마스터 (현행 원장)	
+ERP_B	TB_수주	core		Y	판매주문 헤더 (현행 원장)	
+ERP_B	TB_수주상세	core		Y	판매주문 품목 (현행 원장)	
+ERP_B	TB_세금계산서	core		Y	청구 문서(인보이스/세금계산서) (현행 원장)	
+ERP_B	TB_창고	core		Y	플랜트/창고 마스터 (현행 원장)	
+CRM	Account	core		Y	고객(거래처) 마스터 (현행 원장)	
+CRM	Opportunity	core		Y	영업기회 (현행 원장)	
+SCM	loc_master	core		Y	플랜트/창고 마스터 (현행 원장)	
+SCM	sku_master	core		Y	제품(품목) 마스터 (현행 원장)	
+SCM	wms_shipment	core		Y	출하/배송 내역 (현행 원장)	
+SCM	wms_inventory	core		Y	재고 스냅샷 (현행 원장)	
+ERP_A	ZCODE_MST	code_table		Y	공통 코드표. 일부 코드 그룹만 등록됨.	G59=product_category, G73=uom
+ERP_B	TB_공통코드	code_table		Y	공통 코드표. 일부 코드 그룹만 등록됨.	G24=currency
+CRM	PicklistLabel__c	code_table		Y	공통 코드표. 일부 코드 그룹만 등록됨.	G31=customer_segment
+SCM	cd_master	code_table		Y	공통 코드표. 일부 코드 그룹만 등록됨.	G24=country, G38=sales_org, G45=uom
+ERP_A	ZIF_PLNT_MST_RCV	interface	PLNT_MST	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	MATL_MST_BAK24	backup	MATL_MST	N	제품(품목) 마스터 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_HDR_BAK24	backup	SO_HDR	N	판매주문 헤더 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_ITM_BAK24	backup	SO_ITM	N	판매주문 품목 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_inventory_hist	history	wms_inventory	N	재고 스냅샷 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 wms_inventory 참조.	
+ERP_A	VNDR_MST_BAK24	backup	VNDR_MST	N	공급업체 마스터 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	PO_HDR_HIS	history	PO_HDR	N	구매주문 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 PO_HDR 참조.	
+SCM	stg_loc_master	interface	loc_master	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_수주_수신	interface	TB_수주	N	판매주문 헤더 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_VNDR_MST_RCV	interface	VNDR_MST	N	공급업체 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	TB_품목_이력	history	TB_품목	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_품목 참조.	
+ERP_A	PO_HDR_BAK24	backup	PO_HDR	N	구매주문 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_HDR_HIS	history	SO_HDR	N	판매주문 헤더 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 SO_HDR 참조.	
+ERP_B	IF_TB_창고_수신	interface	TB_창고	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	CUST_MST_BAK24	backup	CUST_MST	N	고객(거래처) 마스터 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	ZIF_BILL_DOC_RCV	interface	BILL_DOC	N	청구 문서(인보이스/세금계산서) 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	CUST_MST_HIS	history	CUST_MST	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 CUST_MST 참조.	
+ERP_B	TB_세금계산서_이력	history	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_세금계산서 참조.	
+CRM	Account__Archive24	backup	Account	N	고객(거래처) 마스터 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_inventory_bak24	backup	wms_inventory	N	재고 스냅샷 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_창고_이력	history	TB_창고	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_창고 참조.	
+ERP_A	ZDM_SO_HDR_MM	mart	SO_HDR	N	판매주문 헤더 월별 집계 마트. 취소 주문이 포함되고 금액이 정수로 반올림됨. 순매출 분석에는 SO_HDR 사용.	
+ERP_B	DM_TB_수주_월집계	mart	TB_수주	N	판매주문 헤더 월별 집계 마트. 취소 주문이 포함되고 금액이 정수로 반올림됨. 순매출 분석에는 TB_수주 사용.	
+SCM	loc_master_hist	history	loc_master	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 loc_master 참조.	
+ERP_B	IF_TB_세금계산서_수신	interface	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	sku_master_hist	history	sku_master	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 sku_master 참조.	
+ERP_B	TB_거래처_백업24	backup	TB_거래처	N	고객(거래처) 마스터 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_shipment_bak24	backup	wms_shipment	N	출하/배송 내역 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	stg_sku_master	interface	sku_master	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_거래처_수신	interface	TB_거래처	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	PLNT_MST_BAK24	backup	PLNT_MST	N	플랜트/창고 마스터 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_세금계산서_백업24	backup	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	BILL_DOC_BAK24	backup	BILL_DOC	N	청구 문서(인보이스/세금계산서) 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_거래처_이력	history	TB_거래처	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_거래처 참조.	
+SCM	wms_shipment_hist	history	wms_shipment	N	출하/배송 내역 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 wms_shipment 참조.	
+ERP_B	TB_창고_백업24	backup	TB_창고	N	플랜트/창고 마스터 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주_이력	history	TB_수주	N	판매주문 헤더 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_수주 참조.	
+CRM	Account__Staging	interface	Account	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+CRM	OpportunityHistory	history	Opportunity	N	영업기회 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 Opportunity 참조.	
+ERP_A	PLNT_MST_HIS	history	PLNT_MST	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 PLNT_MST 참조.	
+SCM	loc_master_bak24	backup	loc_master	N	플랜트/창고 마스터 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주상세_백업24	backup	TB_수주상세	N	판매주문 품목 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+CRM	Opportunity__Archive24	backup	Opportunity	N	영업기회 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	MATL_MST_HIS	history	MATL_MST	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 MATL_MST 참조.	
+CRM	AccountHistory	history	Account	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 Account 참조.	
+ERP_A	VNDR_MST_HIS	history	VNDR_MST	N	공급업체 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 VNDR_MST 참조.	
+ERP_A	ZIF_SO_HDR_RCV	interface	SO_HDR	N	판매주문 헤더 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	sku_master_bak24	backup	sku_master	N	제품(품목) 마스터 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주상세_이력	history	TB_수주상세	N	판매주문 품목 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_수주상세 참조.	
+ERP_B	TB_품목_백업24	backup	TB_품목	N	제품(품목) 마스터 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주_백업24	backup	TB_수주	N	판매주문 헤더 백업본(2024년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	BILL_DOC_HIS	history	BILL_DOC	N	청구 문서(인보이스/세금계산서) 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 BILL_DOC 참조.	
+CRM	Opportunity__Staging	interface	Opportunity	N	영업기회 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_MATL_MST_RCV	interface	MATL_MST	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_수주상세_수신	interface	TB_수주상세	N	판매주문 품목 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_품목_수신	interface	TB_품목	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_SO_ITM_RCV	interface	SO_ITM	N	판매주문 품목 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_CUST_MST_RCV	interface	CUST_MST	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	stg_wms_inventory	interface	wms_inventory	N	재고 스냅샷 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_PO_HDR_RCV	interface	PO_HDR	N	구매주문 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	SO_ITM_HIS	history	SO_ITM	N	판매주문 품목 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 SO_ITM 참조.	
+SCM	stg_wms_shipment	interface	wms_shipment	N	출하/배송 내역 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_PLNT_MST_RCV_2	interface	PLNT_MST	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	MATL_MST_BAK23	backup	MATL_MST	N	제품(품목) 마스터 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_HDR_BAK23	backup	SO_HDR	N	판매주문 헤더 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_ITM_BAK23	backup	SO_ITM	N	판매주문 품목 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_inventory_hist_2	history	wms_inventory	N	재고 스냅샷 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 wms_inventory 참조.	
+ERP_A	VNDR_MST_BAK23	backup	VNDR_MST	N	공급업체 마스터 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	PO_HDR_HIS_2	history	PO_HDR	N	구매주문 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 PO_HDR 참조.	
+SCM	stg_loc_master_2	interface	loc_master	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_수주_수신_2	interface	TB_수주	N	판매주문 헤더 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_VNDR_MST_RCV_2	interface	VNDR_MST	N	공급업체 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	TB_품목_이력_2	history	TB_품목	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_품목 참조.	
+ERP_A	PO_HDR_BAK23	backup	PO_HDR	N	구매주문 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_HDR_HIS_2	history	SO_HDR	N	판매주문 헤더 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 SO_HDR 참조.	
+ERP_B	IF_TB_창고_수신_2	interface	TB_창고	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	CUST_MST_BAK23	backup	CUST_MST	N	고객(거래처) 마스터 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	ZIF_BILL_DOC_RCV_2	interface	BILL_DOC	N	청구 문서(인보이스/세금계산서) 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	CUST_MST_HIS_2	history	CUST_MST	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 CUST_MST 참조.	
+ERP_B	TB_세금계산서_이력_2	history	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_세금계산서 참조.	
+CRM	Account__Archive23	backup	Account	N	고객(거래처) 마스터 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_inventory_bak23	backup	wms_inventory	N	재고 스냅샷 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_창고_이력_2	history	TB_창고	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_창고 참조.	
+ERP_A	ZDM_SO_HDR_MM_2	mart	SO_HDR	N	판매주문 헤더 월별 집계 마트. 취소 주문이 포함되고 금액이 정수로 반올림됨. 순매출 분석에는 SO_HDR 사용.	
+ERP_B	DM_TB_수주_월집계_2	mart	TB_수주	N	판매주문 헤더 월별 집계 마트. 취소 주문이 포함되고 금액이 정수로 반올림됨. 순매출 분석에는 TB_수주 사용.	
+SCM	loc_master_hist_2	history	loc_master	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 loc_master 참조.	
+ERP_B	IF_TB_세금계산서_수신_2	interface	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	sku_master_hist_2	history	sku_master	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 sku_master 참조.	
+ERP_B	TB_거래처_백업23	backup	TB_거래처	N	고객(거래처) 마스터 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_shipment_bak23	backup	wms_shipment	N	출하/배송 내역 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	stg_sku_master_2	interface	sku_master	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_거래처_수신_2	interface	TB_거래처	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	PLNT_MST_BAK23	backup	PLNT_MST	N	플랜트/창고 마스터 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_세금계산서_백업23	backup	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	BILL_DOC_BAK23	backup	BILL_DOC	N	청구 문서(인보이스/세금계산서) 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_거래처_이력_2	history	TB_거래처	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_거래처 참조.	
+SCM	wms_shipment_hist_2	history	wms_shipment	N	출하/배송 내역 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 wms_shipment 참조.	
+ERP_B	TB_창고_백업23	backup	TB_창고	N	플랜트/창고 마스터 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주_이력_2	history	TB_수주	N	판매주문 헤더 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_수주 참조.	
+CRM	Account__Staging_2	interface	Account	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+CRM	OpportunityHistory_2	history	Opportunity	N	영업기회 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 Opportunity 참조.	
+ERP_A	PLNT_MST_HIS_2	history	PLNT_MST	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 PLNT_MST 참조.	
+SCM	loc_master_bak23	backup	loc_master	N	플랜트/창고 마스터 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주상세_백업23	backup	TB_수주상세	N	판매주문 품목 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+CRM	Opportunity__Archive23	backup	Opportunity	N	영업기회 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	MATL_MST_HIS_2	history	MATL_MST	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 MATL_MST 참조.	
+CRM	AccountHistory_2	history	Account	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 Account 참조.	
+ERP_A	VNDR_MST_HIS_2	history	VNDR_MST	N	공급업체 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 VNDR_MST 참조.	
+ERP_A	ZIF_SO_HDR_RCV_2	interface	SO_HDR	N	판매주문 헤더 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	sku_master_bak23	backup	sku_master	N	제품(품목) 마스터 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주상세_이력_2	history	TB_수주상세	N	판매주문 품목 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_수주상세 참조.	
+ERP_B	TB_품목_백업23	backup	TB_품목	N	제품(품목) 마스터 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주_백업23	backup	TB_수주	N	판매주문 헤더 백업본(2023년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	BILL_DOC_HIS_2	history	BILL_DOC	N	청구 문서(인보이스/세금계산서) 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 BILL_DOC 참조.	
+CRM	Opportunity__Staging_2	interface	Opportunity	N	영업기회 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_MATL_MST_RCV_2	interface	MATL_MST	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_수주상세_수신_2	interface	TB_수주상세	N	판매주문 품목 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_품목_수신_2	interface	TB_품목	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_SO_ITM_RCV_2	interface	SO_ITM	N	판매주문 품목 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_CUST_MST_RCV_2	interface	CUST_MST	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	stg_wms_inventory_2	interface	wms_inventory	N	재고 스냅샷 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_PO_HDR_RCV_2	interface	PO_HDR	N	구매주문 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	SO_ITM_HIS_2	history	SO_ITM	N	판매주문 품목 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 SO_ITM 참조.	
+SCM	stg_wms_shipment_2	interface	wms_shipment	N	출하/배송 내역 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_PLNT_MST_RCV_3	interface	PLNT_MST	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	MATL_MST_BAK22	backup	MATL_MST	N	제품(품목) 마스터 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_HDR_BAK22	backup	SO_HDR	N	판매주문 헤더 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_ITM_BAK22	backup	SO_ITM	N	판매주문 품목 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_inventory_hist_3	history	wms_inventory	N	재고 스냅샷 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 wms_inventory 참조.	
+ERP_A	VNDR_MST_BAK22	backup	VNDR_MST	N	공급업체 마스터 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	PO_HDR_HIS_3	history	PO_HDR	N	구매주문 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 PO_HDR 참조.	
+SCM	stg_loc_master_3	interface	loc_master	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_수주_수신_3	interface	TB_수주	N	판매주문 헤더 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_VNDR_MST_RCV_3	interface	VNDR_MST	N	공급업체 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	TB_품목_이력_3	history	TB_품목	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_품목 참조.	
+ERP_A	PO_HDR_BAK22	backup	PO_HDR	N	구매주문 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_HDR_HIS_3	history	SO_HDR	N	판매주문 헤더 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 SO_HDR 참조.	
+ERP_B	IF_TB_창고_수신_3	interface	TB_창고	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	CUST_MST_BAK22	backup	CUST_MST	N	고객(거래처) 마스터 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	ZIF_BILL_DOC_RCV_3	interface	BILL_DOC	N	청구 문서(인보이스/세금계산서) 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	CUST_MST_HIS_3	history	CUST_MST	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 CUST_MST 참조.	
+ERP_B	TB_세금계산서_이력_3	history	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_세금계산서 참조.	
+CRM	Account__Archive22	backup	Account	N	고객(거래처) 마스터 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_inventory_bak22	backup	wms_inventory	N	재고 스냅샷 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_창고_이력_3	history	TB_창고	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_창고 참조.	
+ERP_A	ZDM_SO_HDR_MM_3	mart	SO_HDR	N	판매주문 헤더 월별 집계 마트. 취소 주문이 포함되고 금액이 정수로 반올림됨. 순매출 분석에는 SO_HDR 사용.	
+ERP_B	DM_TB_수주_월집계_3	mart	TB_수주	N	판매주문 헤더 월별 집계 마트. 취소 주문이 포함되고 금액이 정수로 반올림됨. 순매출 분석에는 TB_수주 사용.	
+SCM	loc_master_hist_3	history	loc_master	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 loc_master 참조.	
+ERP_B	IF_TB_세금계산서_수신_3	interface	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	sku_master_hist_3	history	sku_master	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 sku_master 참조.	
+ERP_B	TB_거래처_백업22	backup	TB_거래처	N	고객(거래처) 마스터 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_shipment_bak22	backup	wms_shipment	N	출하/배송 내역 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	stg_sku_master_3	interface	sku_master	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_거래처_수신_3	interface	TB_거래처	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	PLNT_MST_BAK22	backup	PLNT_MST	N	플랜트/창고 마스터 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_세금계산서_백업22	backup	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	BILL_DOC_BAK22	backup	BILL_DOC	N	청구 문서(인보이스/세금계산서) 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_거래처_이력_3	history	TB_거래처	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_거래처 참조.	
+SCM	wms_shipment_hist_3	history	wms_shipment	N	출하/배송 내역 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 wms_shipment 참조.	
+ERP_B	TB_창고_백업22	backup	TB_창고	N	플랜트/창고 마스터 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주_이력_3	history	TB_수주	N	판매주문 헤더 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_수주 참조.	
+CRM	Account__Staging_3	interface	Account	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+CRM	OpportunityHistory_3	history	Opportunity	N	영업기회 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 Opportunity 참조.	
+ERP_A	PLNT_MST_HIS_3	history	PLNT_MST	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 PLNT_MST 참조.	
+SCM	loc_master_bak22	backup	loc_master	N	플랜트/창고 마스터 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주상세_백업22	backup	TB_수주상세	N	판매주문 품목 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+CRM	Opportunity__Archive22	backup	Opportunity	N	영업기회 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	MATL_MST_HIS_3	history	MATL_MST	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 MATL_MST 참조.	
+CRM	AccountHistory_3	history	Account	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 Account 참조.	
+ERP_A	VNDR_MST_HIS_3	history	VNDR_MST	N	공급업체 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 VNDR_MST 참조.	
+ERP_A	ZIF_SO_HDR_RCV_3	interface	SO_HDR	N	판매주문 헤더 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	sku_master_bak22	backup	sku_master	N	제품(품목) 마스터 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주상세_이력_3	history	TB_수주상세	N	판매주문 품목 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_수주상세 참조.	
+ERP_B	TB_품목_백업22	backup	TB_품목	N	제품(품목) 마스터 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주_백업22	backup	TB_수주	N	판매주문 헤더 백업본(2022년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	BILL_DOC_HIS_3	history	BILL_DOC	N	청구 문서(인보이스/세금계산서) 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 BILL_DOC 참조.	
+CRM	Opportunity__Staging_3	interface	Opportunity	N	영업기회 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_MATL_MST_RCV_3	interface	MATL_MST	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_수주상세_수신_3	interface	TB_수주상세	N	판매주문 품목 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_품목_수신_3	interface	TB_품목	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_SO_ITM_RCV_3	interface	SO_ITM	N	판매주문 품목 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_CUST_MST_RCV_3	interface	CUST_MST	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	stg_wms_inventory_3	interface	wms_inventory	N	재고 스냅샷 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_PO_HDR_RCV_3	interface	PO_HDR	N	구매주문 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	SO_ITM_HIS_3	history	SO_ITM	N	판매주문 품목 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 SO_ITM 참조.	
+SCM	stg_wms_shipment_3	interface	wms_shipment	N	출하/배송 내역 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_PLNT_MST_RCV_4	interface	PLNT_MST	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	MATL_MST_BAK21	backup	MATL_MST	N	제품(품목) 마스터 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_HDR_BAK21	backup	SO_HDR	N	판매주문 헤더 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_ITM_BAK21	backup	SO_ITM	N	판매주문 품목 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_inventory_hist_4	history	wms_inventory	N	재고 스냅샷 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 wms_inventory 참조.	
+ERP_A	VNDR_MST_BAK21	backup	VNDR_MST	N	공급업체 마스터 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	PO_HDR_HIS_4	history	PO_HDR	N	구매주문 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 PO_HDR 참조.	
+SCM	stg_loc_master_4	interface	loc_master	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_수주_수신_4	interface	TB_수주	N	판매주문 헤더 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_VNDR_MST_RCV_4	interface	VNDR_MST	N	공급업체 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	TB_품목_이력_4	history	TB_품목	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_품목 참조.	
+ERP_A	PO_HDR_BAK21	backup	PO_HDR	N	구매주문 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_HDR_HIS_4	history	SO_HDR	N	판매주문 헤더 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 SO_HDR 참조.	
+ERP_B	IF_TB_창고_수신_4	interface	TB_창고	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	CUST_MST_BAK21	backup	CUST_MST	N	고객(거래처) 마스터 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	ZIF_BILL_DOC_RCV_4	interface	BILL_DOC	N	청구 문서(인보이스/세금계산서) 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	CUST_MST_HIS_4	history	CUST_MST	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 CUST_MST 참조.	
+ERP_B	TB_세금계산서_이력_4	history	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_세금계산서 참조.	
+CRM	Account__Archive21	backup	Account	N	고객(거래처) 마스터 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_inventory_bak21	backup	wms_inventory	N	재고 스냅샷 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_창고_이력_4	history	TB_창고	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_창고 참조.	
+ERP_A	ZDM_SO_HDR_MM_4	mart	SO_HDR	N	판매주문 헤더 월별 집계 마트. 취소 주문이 포함되고 금액이 정수로 반올림됨. 순매출 분석에는 SO_HDR 사용.	
+ERP_B	DM_TB_수주_월집계_4	mart	TB_수주	N	판매주문 헤더 월별 집계 마트. 취소 주문이 포함되고 금액이 정수로 반올림됨. 순매출 분석에는 TB_수주 사용.	
+SCM	loc_master_hist_4	history	loc_master	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 loc_master 참조.	
+ERP_B	IF_TB_세금계산서_수신_4	interface	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	sku_master_hist_4	history	sku_master	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 sku_master 참조.	
+ERP_B	TB_거래처_백업21	backup	TB_거래처	N	고객(거래처) 마스터 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_shipment_bak21	backup	wms_shipment	N	출하/배송 내역 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	stg_sku_master_4	interface	sku_master	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_거래처_수신_4	interface	TB_거래처	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	PLNT_MST_BAK21	backup	PLNT_MST	N	플랜트/창고 마스터 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_세금계산서_백업21	backup	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	BILL_DOC_BAK21	backup	BILL_DOC	N	청구 문서(인보이스/세금계산서) 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_거래처_이력_4	history	TB_거래처	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_거래처 참조.	
+SCM	wms_shipment_hist_4	history	wms_shipment	N	출하/배송 내역 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 wms_shipment 참조.	
+ERP_B	TB_창고_백업21	backup	TB_창고	N	플랜트/창고 마스터 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주_이력_4	history	TB_수주	N	판매주문 헤더 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_수주 참조.	
+CRM	Account__Staging_4	interface	Account	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+CRM	OpportunityHistory_4	history	Opportunity	N	영업기회 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 Opportunity 참조.	
+ERP_A	PLNT_MST_HIS_4	history	PLNT_MST	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 PLNT_MST 참조.	
+SCM	loc_master_bak21	backup	loc_master	N	플랜트/창고 마스터 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주상세_백업21	backup	TB_수주상세	N	판매주문 품목 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+CRM	Opportunity__Archive21	backup	Opportunity	N	영업기회 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	MATL_MST_HIS_4	history	MATL_MST	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 MATL_MST 참조.	
+CRM	AccountHistory_4	history	Account	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 Account 참조.	
+ERP_A	VNDR_MST_HIS_4	history	VNDR_MST	N	공급업체 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 VNDR_MST 참조.	
+ERP_A	ZIF_SO_HDR_RCV_4	interface	SO_HDR	N	판매주문 헤더 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	sku_master_bak21	backup	sku_master	N	제품(품목) 마스터 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주상세_이력_4	history	TB_수주상세	N	판매주문 품목 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_수주상세 참조.	
+ERP_B	TB_품목_백업21	backup	TB_품목	N	제품(품목) 마스터 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주_백업21	backup	TB_수주	N	판매주문 헤더 백업본(2021년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	BILL_DOC_HIS_4	history	BILL_DOC	N	청구 문서(인보이스/세금계산서) 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 BILL_DOC 참조.	
+CRM	Opportunity__Staging_4	interface	Opportunity	N	영업기회 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_MATL_MST_RCV_4	interface	MATL_MST	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_수주상세_수신_4	interface	TB_수주상세	N	판매주문 품목 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_품목_수신_4	interface	TB_품목	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_SO_ITM_RCV_4	interface	SO_ITM	N	판매주문 품목 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_CUST_MST_RCV_4	interface	CUST_MST	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	stg_wms_inventory_4	interface	wms_inventory	N	재고 스냅샷 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_PO_HDR_RCV_4	interface	PO_HDR	N	구매주문 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	SO_ITM_HIS_4	history	SO_ITM	N	판매주문 품목 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 SO_ITM 참조.	
+SCM	stg_wms_shipment_4	interface	wms_shipment	N	출하/배송 내역 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_PLNT_MST_RCV_5	interface	PLNT_MST	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	MATL_MST_BAK20	backup	MATL_MST	N	제품(품목) 마스터 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_HDR_BAK20	backup	SO_HDR	N	판매주문 헤더 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_ITM_BAK20	backup	SO_ITM	N	판매주문 품목 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_inventory_hist_5	history	wms_inventory	N	재고 스냅샷 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 wms_inventory 참조.	
+ERP_A	VNDR_MST_BAK20	backup	VNDR_MST	N	공급업체 마스터 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	PO_HDR_HIS_5	history	PO_HDR	N	구매주문 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 PO_HDR 참조.	
+SCM	stg_loc_master_5	interface	loc_master	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_수주_수신_5	interface	TB_수주	N	판매주문 헤더 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	ZIF_VNDR_MST_RCV_5	interface	VNDR_MST	N	공급업체 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	TB_품목_이력_5	history	TB_품목	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_품목 참조.	
+ERP_A	PO_HDR_BAK20	backup	PO_HDR	N	구매주문 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	SO_HDR_HIS_5	history	SO_HDR	N	판매주문 헤더 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 SO_HDR 참조.	
+ERP_B	IF_TB_창고_수신_5	interface	TB_창고	N	플랜트/창고 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	CUST_MST_BAK20	backup	CUST_MST	N	고객(거래처) 마스터 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	ZIF_BILL_DOC_RCV_5	interface	BILL_DOC	N	청구 문서(인보이스/세금계산서) 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	CUST_MST_HIS_5	history	CUST_MST	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 CUST_MST 참조.	
+ERP_B	TB_세금계산서_이력_5	history	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_세금계산서 참조.	
+CRM	Account__Archive20	backup	Account	N	고객(거래처) 마스터 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_inventory_bak20	backup	wms_inventory	N	재고 스냅샷 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_창고_이력_5	history	TB_창고	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_창고 참조.	
+ERP_A	ZDM_SO_HDR_MM_5	mart	SO_HDR	N	판매주문 헤더 월별 집계 마트. 취소 주문이 포함되고 금액이 정수로 반올림됨. 순매출 분석에는 SO_HDR 사용.	
+ERP_B	DM_TB_수주_월집계_5	mart	TB_수주	N	판매주문 헤더 월별 집계 마트. 취소 주문이 포함되고 금액이 정수로 반올림됨. 순매출 분석에는 TB_수주 사용.	
+SCM	loc_master_hist_5	history	loc_master	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 loc_master 참조.	
+ERP_B	IF_TB_세금계산서_수신_5	interface	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	sku_master_hist_5	history	sku_master	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 sku_master 참조.	
+ERP_B	TB_거래처_백업20	backup	TB_거래처	N	고객(거래처) 마스터 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	wms_shipment_bak20	backup	wms_shipment	N	출하/배송 내역 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+SCM	stg_sku_master_5	interface	sku_master	N	제품(품목) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_B	IF_TB_거래처_수신_5	interface	TB_거래처	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+ERP_A	PLNT_MST_BAK20	backup	PLNT_MST	N	플랜트/창고 마스터 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_세금계산서_백업20	backup	TB_세금계산서	N	청구 문서(인보이스/세금계산서) 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	BILL_DOC_BAK20	backup	BILL_DOC	N	청구 문서(인보이스/세금계산서) 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_거래처_이력_5	history	TB_거래처	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_거래처 참조.	
+SCM	wms_shipment_hist_5	history	wms_shipment	N	출하/배송 내역 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 wms_shipment 참조.	
+ERP_B	TB_창고_백업20	backup	TB_창고	N	플랜트/창고 마스터 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주_이력_5	history	TB_수주	N	판매주문 헤더 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_수주 참조.	
+CRM	Account__Staging_5	interface	Account	N	고객(거래처) 마스터 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+CRM	OpportunityHistory_5	history	Opportunity	N	영업기회 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 Opportunity 참조.	
+ERP_A	PLNT_MST_HIS_5	history	PLNT_MST	N	플랜트/창고 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 PLNT_MST 참조.	
+SCM	loc_master_bak20	backup	loc_master	N	플랜트/창고 마스터 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주상세_백업20	backup	TB_수주상세	N	판매주문 품목 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+CRM	Opportunity__Archive20	backup	Opportunity	N	영업기회 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	MATL_MST_HIS_5	history	MATL_MST	N	제품(품목) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 MATL_MST 참조.	
+CRM	AccountHistory_5	history	Account	N	고객(거래처) 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 Account 참조.	
+ERP_A	VNDR_MST_HIS_5	history	VNDR_MST	N	공급업체 마스터 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 VNDR_MST 참조.	
+ERP_A	ZIF_SO_HDR_RCV_5	interface	SO_HDR	N	판매주문 헤더 인터페이스 수신 원본 로그. 중복·오류 건이 섞여 있어 건수·금액 집계에 사용 금지.	
+SCM	sku_master_bak20	backup	sku_master	N	제품(품목) 마스터 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주상세_이력_5	history	TB_수주상세	N	판매주문 품목 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 TB_수주상세 참조.	
+ERP_B	TB_품목_백업20	backup	TB_품목	N	제품(품목) 마스터 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_B	TB_수주_백업20	backup	TB_수주	N	판매주문 헤더 백업본(2020년 말 시점). 이후 변경이 반영되지 않았고 일부 행이 빠져 있음. 분석에 사용 금지.	
+ERP_A	BILL_DOC_HIS_5	history	BILL_DOC	N	청구 문서(인보이스/세금계산서) 변경 이력. 키 하나에 여러 행이 있어 집계하면 중복 계산됨. 현재 값은 BILL_DOC 참조.	
+ERP_A	PP_RSLT	other		Y	생산 실적.	
+ERP_B	TB_QM_DEFECT_CD	other		Y	불량 코드 마스터.	
+CRM	SvReq__c	other		Y	서비스 요청.	
+SCM	ar_open	other		Y	매출채권 미결 항목.	
+ERP_A	HR_EVAL	other		Y	인사 평가 결과.	
+ERP_B	TB_HR_ORG	other		Y	조직(부서) 마스터.	
+CRM	FiFxRate__c	other		Y	일별 환율(재무 시스템용).	
+SCM	sy_role	other		Y	권한 역할.	
+ERP_A	TR_VEHICLE	other		Y	배송 차량 마스터.	
+ERP_B	TB_FI_BUDGET	other		Y	부서별 예산.	
+CRM	SdQuotD__c	other		Y	견적 품목.	
+SCM	sd_claim	other		Y	판매 클레임.	
+ERP_A	MM_PR_H	other		Y	구매 요청 헤더.	
+ERP_B	TB_QM_INSP	other		Y	품질 검사 내역.	
+CRM	MmGr__c	other		Y	구매 입고 내역.	
+SCM	wh_loc	other		Y	창고 로케이션 마스터.	
+ERP_A	MK_SEND_LOG	other		Y	메시지 발송 로그.	
+ERP_B	TB_FI_TAX_CD	other		Y	세금 코드.	
+CRM	SvSurvey__c	other		Y	서비스 만족도 조사.	
+SCM	gl_jrnl_d	other		Y	회계 전표 라인.	
+ERP_A	MK_CAMP_RSLT	other		Y	캠페인 일별 성과.	
+ERP_B	TB_SY_LOG_ACS	other		Y	시스템 접속 로그.	
+CRM	TrFrtCost__c	other		Y	운임 정산.	
+SCM	pp_rout	other		Y	공정 라우팅.	
+ERP_A	CS_VOC	other		Y	고객의 소리(VOC).	
+ERP_B	TB_SY_FILE	other		Y	첨부 파일 메타.	
+CRM	SyBatchLog__c	other		Y	배치 실행 로그.	
+SCM	sd_prc_list	other		Y	채널별 가격표.	
+ERP_A	MM_VNDR_EVAL	other		Y	공급업체 정기 평가.	
+ERP_B	TB_MK_COUPON_USE	other		Y	쿠폰 사용 내역.	
+CRM	QmCapa__c	other		Y	시정·예방 조치.	
+SCM	sy_menu	other		Y	메뉴 마스터.	
+ERP_A	SY_CAL	other		Y	영업일 달력.	
+ERP_B	TB_WH_ADJ	other		Y	재고 실사 조정.	
+CRM	FiCctr__c	other		Y	코스트센터 마스터.	
+SCM	gl_acct	other		Y	회계 계정과목 마스터.	
+ERP_A	GL_JRNL_H	other		Y	회계 전표 헤더.	
+ERP_B	TB_CS_CNTCT	other		Y	고객 접촉 이력.	
+CRM	WhPick__c	other		Y	피킹 지시.	
+SCM	sy_user_role	other		Y	사용자별 역할.	
+ERP_A	SD_RETURN	other		Y	반품 접수.	
+ERP_B	TB_SD_QUOT_H	other		Y	견적 헤더.	
+CRM	SyUser__c	other		Y	시스템 사용자.	
+SCM	cs_agr	other		Y	고객 마케팅 수신 동의.	
+ERP_A	MM_VNDR_CNTR	other		Y	공급업체 계약.	
+ERP_B	TB_HR_ATTND	other		Y	일별 근태 기록.	
+CRM	CsContract__c	other		Y	고객 계약.	
+SCM	hr_payroll	other		Y	월별 급여 지급 내역.	
+ERP_A	PP_ORD	other		Y	생산 오더.	
+ERP_B	TB_MM_PR_D	other		Y	구매 요청 품목.	
+CRM	HrEdu__c	other		Y	교육 이수 내역.	
+SCM	sv_visit	other		Y	서비스 방문 일정.	
+ERP_A	MK_CAMP	other		Y	마케팅 캠페인 마스터.	
+ERP_B	TB_AP_OPEN	other		Y	매입채무 미결 항목.	
+CRM	PpBom__c	other		Y	자재 명세서(BOM).	
+SCM	tr_route	other		Y	배송 노선 마스터.	
+ERP_A	FI_CLOSE_LOG	other		Y	월 결산 마감 로그.	
+ERP_B	TB_QM_DEFECT	other		Y	불량 발생 내역.	
+CRM	HrLeave__c	other		Y	휴가 신청 내역.	
+SCM	mk_coupon	other		Y	쿠폰 마스터.	
+ERP_A	SD_PLAN_MM	other		Y	월별 판매 계획.	
+ERP_B	TB_WH_INOUT	other		Y	창고 입출고 이력.	
+CRM	PpRslt__c	other		Y	생산 실적.	
+SCM	qm_defect_cd	other		Y	불량 코드 마스터.	
+ERP_A	SV_REQ	other		Y	서비스 요청.	
+ERP_B	TB_AR_OPEN	other		Y	매출채권 미결 항목.	
+CRM	HrEval__c	other		Y	인사 평가 결과.	
+SCM	hr_org	other		Y	조직(부서) 마스터.	
+ERP_A	FI_FX_RATE	other		Y	일별 환율(재무 시스템용).	
+ERP_B	TB_SY_ROLE	other		Y	권한 역할.	
+CRM	TrVehicle__c	other		Y	배송 차량 마스터.	
+SCM	fi_budget	other		Y	부서별 예산.	
+ERP_A	SD_QUOT_D	other		Y	견적 품목.	
+ERP_B	TB_SD_CLAIM	other		Y	판매 클레임.	
+CRM	MmPrH__c	other		Y	구매 요청 헤더.	
+SCM	qm_insp	other		Y	품질 검사 내역.	
+ERP_A	MM_GR	other		Y	구매 입고 내역.	
+ERP_B	TB_WH_LOC	other		Y	창고 로케이션 마스터.	
+CRM	MkSendLog__c	other		Y	메시지 발송 로그.	
+SCM	fi_tax_cd	other		Y	세금 코드.	
+ERP_A	SV_SURVEY	other		Y	서비스 만족도 조사.	
+ERP_B	TB_GL_JRNL_D	other		Y	회계 전표 라인.	
+CRM	MkCampRslt__c	other		Y	캠페인 일별 성과.	
+SCM	sy_log_acs	other		Y	시스템 접속 로그.	
+ERP_A	TR_FRT_COST	other		Y	운임 정산.	
+ERP_B	TB_PP_ROUT	other		Y	공정 라우팅.	
+CRM	CsVoc__c	other		Y	고객의 소리(VOC).	
+SCM	sy_file	other		Y	첨부 파일 메타.	
+ERP_A	SY_BATCH_LOG	other		Y	배치 실행 로그.	
+ERP_B	TB_SD_PRC_LIST	other		Y	채널별 가격표.	
+CRM	MmVndrEval__c	other		Y	공급업체 정기 평가.	
+SCM	mk_coupon_use	other		Y	쿠폰 사용 내역.	
+ERP_A	QM_CAPA	other		Y	시정·예방 조치.	
+ERP_B	TB_SY_MENU	other		Y	메뉴 마스터.	
+CRM	SyCal__c	other		Y	영업일 달력.	
+SCM	wh_adj	other		Y	재고 실사 조정.	
+ERP_A	FI_CCTR	other		Y	코스트센터 마스터.	
+ERP_B	TB_GL_ACCT	other		Y	회계 계정과목 마스터.	
+CRM	GlJrnlH__c	other		Y	회계 전표 헤더.	
+SCM	cs_cntct	other		Y	고객 접촉 이력.	
+ERP_A	WH_PICK	other		Y	피킹 지시.	
+ERP_B	TB_SY_USER_ROLE	other		Y	사용자별 역할.	
+CRM	SdReturn__c	other		Y	반품 접수.	
+SCM	sd_quot_h	other		Y	견적 헤더.	
+ERP_A	SY_USER	other		Y	시스템 사용자.	
+ERP_B	TB_CS_AGR	other		Y	고객 마케팅 수신 동의.	
+CRM	MmVndrCntr__c	other		Y	공급업체 계약.	
+SCM	hr_attnd	other		Y	일별 근태 기록.	
+ERP_A	CS_CONTRACT	other		Y	고객 계약.	
+ERP_B	TB_HR_PAYROLL	other		Y	월별 급여 지급 내역.	
+CRM	PpOrd__c	other		Y	생산 오더.	
+SCM	mm_pr_d	other		Y	구매 요청 품목.	
+ERP_A	HR_EDU	other		Y	교육 이수 내역.	
+ERP_B	TB_SV_VISIT	other		Y	서비스 방문 일정.	
+CRM	MkCamp__c	other		Y	마케팅 캠페인 마스터.	
+SCM	ap_open	other		Y	매입채무 미결 항목.	
+ERP_A	PP_BOM	other		Y	자재 명세서(BOM).	
+ERP_B	TB_TR_ROUTE	other		Y	배송 노선 마스터.	
+CRM	FiCloseLog__c	other		Y	월 결산 마감 로그.	
+SCM	qm_defect	other		Y	불량 발생 내역.	
+ERP_A	HR_LEAVE	other		Y	휴가 신청 내역.	
+ERP_B	TB_MK_COUPON	other		Y	쿠폰 마스터.	
+CRM	SdPlanMm__c	other		Y	월별 판매 계획.	
+SCM	wh_inout	other		Y	창고 입출고 이력.	
+ERP_A	PP_RSLT_2	other		Y	생산 실적.	
+ERP_B	TB_QM_DEFECT_CD_2	other		Y	불량 코드 마스터.	
+CRM	SvReq__c_2	other		Y	서비스 요청.	
+SCM	ar_open_2	other		Y	매출채권 미결 항목.	
+ERP_A	HR_EVAL_2	other		Y	인사 평가 결과.	
+ERP_B	TB_HR_ORG_2	other		Y	조직(부서) 마스터.	
+CRM	FiFxRate__c_2	other		Y	일별 환율(재무 시스템용).	
+SCM	sy_role_2	other		Y	권한 역할.	
+ERP_A	TR_VEHICLE_2	other		Y	배송 차량 마스터.	
+ERP_B	TB_FI_BUDGET_2	other		Y	부서별 예산.	
+CRM	SdQuotD__c_2	other		Y	견적 품목.	
+SCM	sd_claim_2	other		Y	판매 클레임.	
+ERP_A	MM_PR_H_2	other		Y	구매 요청 헤더.	
+ERP_B	TB_QM_INSP_2	other		Y	품질 검사 내역.	
+CRM	MmGr__c_2	other		Y	구매 입고 내역.	
+SCM	wh_loc_2	other		Y	창고 로케이션 마스터.	
+ERP_A	MK_SEND_LOG_2	other		Y	메시지 발송 로그.	
+ERP_B	TB_FI_TAX_CD_2	other		Y	세금 코드.	
+CRM	SvSurvey__c_2	other		Y	서비스 만족도 조사.	
+SCM	gl_jrnl_d_2	other		Y	회계 전표 라인.	
+ERP_A	MK_CAMP_RSLT_2	other		Y	캠페인 일별 성과.	
+ERP_B	TB_SY_LOG_ACS_2	other		Y	시스템 접속 로그.	
+CRM	TrFrtCost__c_2	other		Y	운임 정산.	
+SCM	pp_rout_2	other		Y	공정 라우팅.	
+ERP_A	CS_VOC_2	other		Y	고객의 소리(VOC).	
+ERP_B	TB_SY_FILE_2	other		Y	첨부 파일 메타.	
+CRM	SyBatchLog__c_2	other		Y	배치 실행 로그.	
+SCM	sd_prc_list_2	other		Y	채널별 가격표.	
+ERP_A	MM_VNDR_EVAL_2	other		Y	공급업체 정기 평가.	
+ERP_B	TB_MK_COUPON_USE_2	other		Y	쿠폰 사용 내역.	
+CRM	QmCapa__c_2	other		Y	시정·예방 조치.	
+SCM	sy_menu_2	other		Y	메뉴 마스터.	
+ERP_A	SY_CAL_2	other		Y	영업일 달력.	
+ERP_B	TB_WH_ADJ_2	other		Y	재고 실사 조정.	
+CRM	FiCctr__c_2	other		Y	코스트센터 마스터.	
+SCM	gl_acct_2	other		Y	회계 계정과목 마스터.	
+ERP_A	GL_JRNL_H_2	other		Y	회계 전표 헤더.	
+ERP_B	TB_CS_CNTCT_2	other		Y	고객 접촉 이력.	
+CRM	WhPick__c_2	other		Y	피킹 지시.	
+SCM	sy_user_role_2	other		Y	사용자별 역할.	
+ERP_A	SD_RETURN_2	other		Y	반품 접수.	
+ERP_B	TB_SD_QUOT_H_2	other		Y	견적 헤더.	
+CRM	SyUser__c_2	other		Y	시스템 사용자.	
+SCM	cs_agr_2	other		Y	고객 마케팅 수신 동의.	
+ERP_A	MM_VNDR_CNTR_2	other		Y	공급업체 계약.	
+ERP_B	TB_HR_ATTND_2	other		Y	일별 근태 기록.	
+CRM	CsContract__c_2	other		Y	고객 계약.	
+SCM	hr_payroll_2	other		Y	월별 급여 지급 내역.	
+ERP_A	PP_ORD_2	other		Y	생산 오더.	
+ERP_B	TB_MM_PR_D_2	other		Y	구매 요청 품목.	
+CRM	HrEdu__c_2	other		Y	교육 이수 내역.	
+SCM	sv_visit_2	other		Y	서비스 방문 일정.	
+ERP_A	MK_CAMP_2	other		Y	마케팅 캠페인 마스터.	
+ERP_B	TB_AP_OPEN_2	other		Y	매입채무 미결 항목.	
+CRM	PpBom__c_2	other		Y	자재 명세서(BOM).	
+SCM	tr_route_2	other		Y	배송 노선 마스터.	
+ERP_A	FI_CLOSE_LOG_2	other		Y	월 결산 마감 로그.	
+ERP_B	TB_QM_DEFECT_2	other		Y	불량 발생 내역.	
+CRM	HrLeave__c_2	other		Y	휴가 신청 내역.	
+SCM	mk_coupon_2	other		Y	쿠폰 마스터.	
+ERP_A	SD_PLAN_MM_2	other		Y	월별 판매 계획.	
+ERP_B	TB_WH_INOUT_2	other		Y	창고 입출고 이력.	
+CRM	PpRslt__c_2	other		Y	생산 실적.	
+SCM	qm_defect_cd_2	other		Y	불량 코드 마스터.	
+ERP_A	SV_REQ_2	other		Y	서비스 요청.	
+ERP_B	TB_AR_OPEN_2	other		Y	매출채권 미결 항목.	
+CRM	HrEval__c_2	other		Y	인사 평가 결과.	
+SCM	hr_org_2	other		Y	조직(부서) 마스터.	
+ERP_A	FI_FX_RATE_2	other		Y	일별 환율(재무 시스템용).	
+ERP_B	TB_SY_ROLE_2	other		Y	권한 역할.	
+CRM	TrVehicle__c_2	other		Y	배송 차량 마스터.	
+SCM	fi_budget_2	other		Y	부서별 예산.	
+ERP_A	SD_QUOT_D_2	other		Y	견적 품목.	
+ERP_B	TB_SD_CLAIM_2	other		Y	판매 클레임.	
+CRM	MmPrH__c_2	other		Y	구매 요청 헤더.	
+SCM	qm_insp_2	other		Y	품질 검사 내역.	
+ERP_A	MM_GR_2	other		Y	구매 입고 내역.	
+ERP_B	TB_WH_LOC_2	other		Y	창고 로케이션 마스터.	
+CRM	MkSendLog__c_2	other		Y	메시지 발송 로그.	
+SCM	fi_tax_cd_2	other		Y	세금 코드.	
+ERP_A	SV_SURVEY_2	other		Y	서비스 만족도 조사.	
+ERP_B	TB_GL_JRNL_D_2	other		Y	회계 전표 라인.	
+CRM	MkCampRslt__c_2	other		Y	캠페인 일별 성과.	
+SCM	sy_log_acs_2	other		Y	시스템 접속 로그.	
+ERP_A	TR_FRT_COST_2	other		Y	운임 정산.	
+ERP_B	TB_PP_ROUT_2	other		Y	공정 라우팅.	
+CRM	CsVoc__c_2	other		Y	고객의 소리(VOC).	
+SCM	sy_file_2	other		Y	첨부 파일 메타.	
+ERP_A	SY_BATCH_LOG_2	other		Y	배치 실행 로그.	
+ERP_B	TB_SD_PRC_LIST_2	other		Y	채널별 가격표.	
+CRM	MmVndrEval__c_2	other		Y	공급업체 정기 평가.	
+SCM	mk_coupon_use_2	other		Y	쿠폰 사용 내역.	
+ERP_A	QM_CAPA_2	other		Y	시정·예방 조치.	
+ERP_B	TB_SY_MENU_2	other		Y	메뉴 마스터.	
+CRM	SyCal__c_2	other		Y	영업일 달력.	
+SCM	wh_adj_2	other		Y	재고 실사 조정.	
+ERP_A	FI_CCTR_2	other		Y	코스트센터 마스터.	
+ERP_B	TB_GL_ACCT_2	other		Y	회계 계정과목 마스터.	
+CRM	GlJrnlH__c_2	other		Y	회계 전표 헤더.	
+SCM	cs_cntct_2	other		Y	고객 접촉 이력.	
+ERP_A	WH_PICK_2	other		Y	피킹 지시.	
+ERP_B	TB_SY_USER_ROLE_2	other		Y	사용자별 역할.	
+CRM	SdReturn__c_2	other		Y	반품 접수.	
+SCM	sd_quot_h_2	other		Y	견적 헤더.	
+ERP_A	SY_USER_2	other		Y	시스템 사용자.	
+ERP_B	TB_CS_AGR_2	other		Y	고객 마케팅 수신 동의.	
+CRM	MmVndrCntr__c_2	other		Y	공급업체 계약.	
+SCM	hr_attnd_2	other		Y	일별 근태 기록.	
+ERP_A	CS_CONTRACT_2	other		Y	고객 계약.	
+ERP_B	TB_HR_PAYROLL_2	other		Y	월별 급여 지급 내역.	
+CRM	PpOrd__c_2	other		Y	생산 오더.	
+SCM	mm_pr_d_2	other		Y	구매 요청 품목.	
+ERP_A	HR_EDU_2	other		Y	교육 이수 내역.	
+ERP_B	TB_SV_VISIT_2	other		Y	서비스 방문 일정.	
+CRM	MkCamp__c_2	other		Y	마케팅 캠페인 마스터.	
+SCM	ap_open_2	other		Y	매입채무 미결 항목.	
+ERP_A	PP_BOM_2	other		Y	자재 명세서(BOM).	
+ERP_B	TB_TR_ROUTE_2	other		Y	배송 노선 마스터.	
+CRM	FiCloseLog__c_2	other		Y	월 결산 마감 로그.	
+SCM	qm_defect_2	other		Y	불량 발생 내역.	
+ERP_A	HR_LEAVE_2	other		Y	휴가 신청 내역.	
+ERP_B	TB_MK_COUPON_2	other		Y	쿠폰 마스터.	
+CRM	SdPlanMm__c_2	other		Y	월별 판매 계획.	
+SCM	wh_inout_2	other		Y	창고 입출고 이력.	
+ERP_A	PP_RSLT_3	other		Y	생산 실적.	
+ERP_B	TB_QM_DEFECT_CD_3	other		Y	불량 코드 마스터.	
+CRM	SvReq__c_3	other		Y	서비스 요청.	
+SCM	ar_open_3	other		Y	매출채권 미결 항목.	
+ERP_A	HR_EVAL_3	other		Y	인사 평가 결과.	
+ERP_B	TB_HR_ORG_3	other		Y	조직(부서) 마스터.	
+CRM	FiFxRate__c_3	other		Y	일별 환율(재무 시스템용).	
+SCM	sy_role_3	other		Y	권한 역할.	
+ERP_A	TR_VEHICLE_3	other		Y	배송 차량 마스터.	
+ERP_B	TB_FI_BUDGET_3	other		Y	부서별 예산.	
+CRM	SdQuotD__c_3	other		Y	견적 품목.	
+SCM	sd_claim_3	other		Y	판매 클레임.	
+ERP_A	MM_PR_H_3	other		Y	구매 요청 헤더.	
+ERP_B	TB_QM_INSP_3	other		Y	품질 검사 내역.	
+CRM	MmGr__c_3	other		Y	구매 입고 내역.	
+SCM	wh_loc_3	other		Y	창고 로케이션 마스터.	
+ERP_A	MK_SEND_LOG_3	other		Y	메시지 발송 로그.	
+ERP_B	TB_FI_TAX_CD_3	other		Y	세금 코드.	
+CRM	SvSurvey__c_3	other		Y	서비스 만족도 조사.	
+SCM	gl_jrnl_d_3	other		Y	회계 전표 라인.	
+ERP_A	MK_CAMP_RSLT_3	other		Y	캠페인 일별 성과.	
+ERP_B	TB_SY_LOG_ACS_3	other		Y	시스템 접속 로그.	
+CRM	TrFrtCost__c_3	other		Y	운임 정산.	
+SCM	pp_rout_3	other		Y	공정 라우팅.	
+ERP_A	CS_VOC_3	other		Y	고객의 소리(VOC).	
+ERP_B	TB_SY_FILE_3	other		Y	첨부 파일 메타.	
+CRM	SyBatchLog__c_3	other		Y	배치 실행 로그.	
+SCM	sd_prc_list_3	other		Y	채널별 가격표.	
+ERP_A	MM_VNDR_EVAL_3	other		Y	공급업체 정기 평가.	
+ERP_B	TB_MK_COUPON_USE_3	other		Y	쿠폰 사용 내역.	
+CRM	QmCapa__c_3	other		Y	시정·예방 조치.	
+SCM	sy_menu_3	other		Y	메뉴 마스터.	
+ERP_A	SY_CAL_3	other		Y	영업일 달력.	
+ERP_B	TB_WH_ADJ_3	other		Y	재고 실사 조정.	
+CRM	FiCctr__c_3	other		Y	코스트센터 마스터.	
+SCM	gl_acct_3	other		Y	회계 계정과목 마스터.	
+ERP_A	GL_JRNL_H_3	other		Y	회계 전표 헤더.	
+ERP_B	TB_CS_CNTCT_3	other		Y	고객 접촉 이력.	
+CRM	WhPick__c_3	other		Y	피킹 지시.	
+SCM	sy_user_role_3	other		Y	사용자별 역할.	
+ERP_A	SD_RETURN_3	other		Y	반품 접수.	
+ERP_B	TB_SD_QUOT_H_3	other		Y	견적 헤더.	
+CRM	SyUser__c_3	other		Y	시스템 사용자.	
+SCM	cs_agr_3	other		Y	고객 마케팅 수신 동의.	
+ERP_A	MM_VNDR_CNTR_3	other		Y	공급업체 계약.	
+ERP_B	TB_HR_ATTND_3	other		Y	일별 근태 기록.	
+CRM	CsContract__c_3	other		Y	고객 계약.	
+SCM	hr_payroll_3	other		Y	월별 급여 지급 내역.	
+ERP_A	PP_ORD_3	other		Y	생산 오더.	
+ERP_B	TB_MM_PR_D_3	other		Y	구매 요청 품목.	
+CRM	HrEdu__c_3	other		Y	교육 이수 내역.	
+SCM	sv_visit_3	other		Y	서비스 방문 일정.	

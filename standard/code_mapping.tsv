@@ -1,0 +1,794 @@
+system	table	local_column	standard_term	code_group	local_value	standard_code
+ERP_A	CUST_MST	NATN_CD	country_code	country	 CN	CN
+ERP_A	CUST_MST	NATN_CD	country_code	country	 IN	IN
+ERP_A	CUST_MST	NATN_CD	country_code	country	 US	US
+ERP_A	CUST_MST	NATN_CD	country_code	country	 VN	VN
+ERP_A	CUST_MST	NATN_CD	country_code	country	076	BR
+ERP_A	CUST_MST	NATN_CD	country_code	country	156	CN
+ERP_A	CUST_MST	NATN_CD	country_code	country	276	DE
+ERP_A	CUST_MST	NATN_CD	country_code	country	356	IN
+ERP_A	CUST_MST	NATN_CD	country_code	country	392	JP
+ERP_A	CUST_MST	NATN_CD	country_code	country	410	KR
+ERP_A	CUST_MST	NATN_CD	country_code	country	484	MX
+ERP_A	CUST_MST	NATN_CD	country_code	country	704	VN
+ERP_A	CUST_MST	NATN_CD	country_code	country	826	GB
+ERP_A	CUST_MST	NATN_CD	country_code	country	840	US
+ERP_A	CUST_MST	NATN_CD	country_code	country	BR	BR
+ERP_A	CUST_MST	NATN_CD	country_code	country	Brazil	BR
+ERP_A	CUST_MST	NATN_CD	country_code	country	CN	CN
+ERP_A	CUST_MST	NATN_CD	country_code	country	CN  	CN
+ERP_A	CUST_MST	NATN_CD	country_code	country	China	CN
+ERP_A	CUST_MST	NATN_CD	country_code	country	Cn	CN
+ERP_A	CUST_MST	NATN_CD	country_code	country	DE	DE
+ERP_A	CUST_MST	NATN_CD	country_code	country	De	DE
+ERP_A	CUST_MST	NATN_CD	country_code	country	GB	GB
+ERP_A	CUST_MST	NATN_CD	country_code	country	GB  	GB
+ERP_A	CUST_MST	NATN_CD	country_code	country	Gb	GB
+ERP_A	CUST_MST	NATN_CD	country_code	country	Germany	DE
+ERP_A	CUST_MST	NATN_CD	country_code	country	IN	IN
+ERP_A	CUST_MST	NATN_CD	country_code	country	IN  	IN
+ERP_A	CUST_MST	NATN_CD	country_code	country	In	IN
+ERP_A	CUST_MST	NATN_CD	country_code	country	India	IN
+ERP_A	CUST_MST	NATN_CD	country_code	country	JP	JP
+ERP_A	CUST_MST	NATN_CD	country_code	country	Japan	JP
+ERP_A	CUST_MST	NATN_CD	country_code	country	Jp	JP
+ERP_A	CUST_MST	NATN_CD	country_code	country	KR	KR
+ERP_A	CUST_MST	NATN_CD	country_code	country	KR  	KR
+ERP_A	CUST_MST	NATN_CD	country_code	country	Kr	KR
+ERP_A	CUST_MST	NATN_CD	country_code	country	MX	MX
+ERP_A	CUST_MST	NATN_CD	country_code	country	MX  	MX
+ERP_A	CUST_MST	NATN_CD	country_code	country	Mexico	MX
+ERP_A	CUST_MST	NATN_CD	country_code	country	Mx	MX
+ERP_A	CUST_MST	NATN_CD	country_code	country	South Korea	KR
+ERP_A	CUST_MST	NATN_CD	country_code	country	US	US
+ERP_A	CUST_MST	NATN_CD	country_code	country	United Kingdom	GB
+ERP_A	CUST_MST	NATN_CD	country_code	country	United States	US
+ERP_A	CUST_MST	NATN_CD	country_code	country	Us	US
+ERP_A	CUST_MST	NATN_CD	country_code	country	VN	VN
+ERP_A	CUST_MST	NATN_CD	country_code	country	VN  	VN
+ERP_A	CUST_MST	NATN_CD	country_code	country	Vietnam	VN
+ERP_A	CUST_MST	NATN_CD	country_code	country	Vn	VN
+ERP_A	CUST_MST	NATN_CD	country_code	country	br	BR
+ERP_A	CUST_MST	NATN_CD	country_code	country	cn	CN
+ERP_A	CUST_MST	NATN_CD	country_code	country	de	DE
+ERP_A	CUST_MST	NATN_CD	country_code	country	gb	GB
+ERP_A	CUST_MST	NATN_CD	country_code	country	in	IN
+ERP_A	CUST_MST	NATN_CD	country_code	country	jp	JP
+ERP_A	CUST_MST	NATN_CD	country_code	country	kr	KR
+ERP_A	CUST_MST	NATN_CD	country_code	country	mx	MX
+ERP_A	CUST_MST	NATN_CD	country_code	country	us	US
+ERP_A	CUST_MST	NATN_CD	country_code	country	vn	VN
+ERP_A	CUST_MST	NATN_CD	country_code	country	대한민국	KR
+ERP_A	CUST_MST	NATN_CD	country_code	country	독일	DE
+ERP_A	CUST_MST	NATN_CD	country_code	country	멕시코	MX
+ERP_A	CUST_MST	NATN_CD	country_code	country	미국	US
+ERP_A	CUST_MST	NATN_CD	country_code	country	베트남	VN
+ERP_A	CUST_MST	NATN_CD	country_code	country	브라질	BR
+ERP_A	CUST_MST	NATN_CD	country_code	country	영국	GB
+ERP_A	CUST_MST	NATN_CD	country_code	country	인도	IN
+ERP_A	CUST_MST	NATN_CD	country_code	country	일본	JP
+ERP_A	CUST_MST	NATN_CD	country_code	country	중국	CN
+ERP_A	CUST_MST	NATN_CD	country_code	country	한국	KR
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	 E	ENT
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	 P	PUB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	 S	SMB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	E	ENT
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	E  	ENT
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	ENT	ENT
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	Enterprise	ENT
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	P	PUB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	P  	PUB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	PUB	PUB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	Public Sector	PUB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	S	SMB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	S  	SMB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	SMB	SMB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	Small Business	SMB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	e	ENT
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	p	PUB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	s	SMB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	공공	PUB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	공공기관	PUB
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	대기업	ENT
+ERP_A	CUST_MST	CUST_GRP	customer_segment_code	customer_segment	중소기업	SMB
+ERP_A	CUST_MST	USE_YN	active_yn	yn	0	N
+ERP_A	CUST_MST	USE_YN	active_yn	yn	1	Y
+ERP_A	CUST_MST	USE_YN	active_yn	yn	F	N
+ERP_A	CUST_MST	USE_YN	active_yn	yn	N	N
+ERP_A	CUST_MST	USE_YN	active_yn	yn	T	Y
+ERP_A	CUST_MST	USE_YN	active_yn	yn	Y	Y
+ERP_A	CUST_MST	USE_YN	active_yn	yn	false	N
+ERP_A	CUST_MST	USE_YN	active_yn	yn	n	N
+ERP_A	CUST_MST	USE_YN	active_yn	yn	true	Y
+ERP_A	CUST_MST	USE_YN	active_yn	yn	y	Y
+ERP_A	CUST_MST	USE_YN	active_yn	yn	아니오	N
+ERP_A	CUST_MST	USE_YN	active_yn	yn	예	Y
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	 100	ELEC
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	 400	PACK
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	100	ELEC
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	100 	ELEC
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	200	MECH
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	200 	MECH
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	300	CHEM
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	300 	CHEM
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	400	PACK
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	400  	PACK
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	CHEM	CHEM
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	ELEC	ELEC
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	MECH	MECH
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	PACK	PACK
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	기계	MECH
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	기계부품	MECH
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	전자	ELEC
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	전자부품	ELEC
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	포장	PACK
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	포장재	PACK
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	화학	CHEM
+ERP_A	MATL_MST	MATL_GRP	product_category_code	product_category	화학소재	CHEM
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	 BOX	BOX
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	BOX	BOX
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	BOX  	BOX
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	BX	BOX
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	Box	BOX
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	EA	EA
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	EA  	EA
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	Ea	EA
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	KG	KG
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	KG  	KG
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	KGM	KG
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	Kg	KG
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	PCS	EA
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	box	BOX
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	ea	EA
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	kg	KG
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	개	EA
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	박스	BOX
+ERP_A	MATL_MST	ZZ_FLD057	unit_of_measure_code	uom	킬로그램	KG
+ERP_A	MATL_MST	PRC_CURR	currency_code	currency	 USD	USD
+ERP_A	MATL_MST	PRC_CURR	currency_code	currency	USD	USD
+ERP_A	MATL_MST	PRC_CURR	currency_code	currency	Usd	USD
+ERP_A	MATL_MST	PRC_CURR	currency_code	currency	usd	USD
+ERP_A	MATL_MST	PRC_CURR	currency_code	currency	달러	USD
+ERP_A	MATL_MST	PRC_CURR	currency_code	currency	미국 달러	USD
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	 10	OPEN
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	 20	CONFIRMED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	 30	SHIPPED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	 40	INVOICED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	 90	CANCELLED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	10	OPEN
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	10 	OPEN
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	10  	OPEN
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	20	CONFIRMED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	20 	CONFIRMED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	20  	CONFIRMED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	30	SHIPPED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	30 	SHIPPED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	30  	SHIPPED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	40	INVOICED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	40 	INVOICED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	40  	INVOICED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	90	CANCELLED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	90 	CANCELLED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	90  	CANCELLED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	CANCELLED	CANCELLED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	CONFIRMED	CONFIRMED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	INVOICED	INVOICED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	OPEN	OPEN
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	SHIPPED	SHIPPED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	접수	OPEN
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	청구	INVOICED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	청구완료	INVOICED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	출하	SHIPPED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	취소	CANCELLED
+ERP_A	SO_HDR	SO_STAT	order_status_code	order_status	확정	CONFIRMED
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	 CNY	CNY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	 EUR	EUR
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	 JPY	JPY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	 KRW	KRW
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	 USD	USD
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	CNY	CNY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	CNY  	CNY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	Cny	CNY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	EUR	EUR
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	EUR  	EUR
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	Eur	EUR
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	JPY	JPY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	JPY  	JPY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	Jpy	JPY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	KRW	KRW
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	KRW  	KRW
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	Krw	KRW
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	USD	USD
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	USD  	USD
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	Usd	USD
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	cny	CNY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	eur	EUR
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	jpy	JPY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	krw	KRW
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	usd	USD
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	달러	USD
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	대한민국 원	KRW
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	미국 달러	USD
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	엔	JPY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	원	KRW
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	위안	CNY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	유로	EUR
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	일본 엔	JPY
+ERP_A	SO_HDR	DOC_CURR	currency_code	currency	중국 위안	CNY
+ERP_A	SO_HDR	SLS_ORG	sales_org_code	sales_org	 GL01	1000
+ERP_A	SO_HDR	SLS_ORG	sales_org_code	sales_org	1000	1000
+ERP_A	SO_HDR	SLS_ORG	sales_org_code	sales_org	A	1000
+ERP_A	SO_HDR	SLS_ORG	sales_org_code	sales_org	GL01	1000
+ERP_A	SO_HDR	SLS_ORG	sales_org_code	sales_org	GL01  	1000
+ERP_A	SO_HDR	SLS_ORG	sales_org_code	sales_org	Gl01	1000
+ERP_A	SO_HDR	SLS_ORG	sales_org_code	sales_org	gl01	1000
+ERP_A	SO_HDR	SLS_ORG	sales_org_code	sales_org	글로벌 영업조직	1000
+ERP_A	SO_HDR	SLS_ORG	sales_org_code	sales_org	해외	1000
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	 CNY	CNY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	 EUR	EUR
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	 JPY	JPY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	 KRW	KRW
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	 USD	USD
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	CNY	CNY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	CNY  	CNY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	Cny	CNY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	EUR	EUR
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	EUR  	EUR
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	Eur	EUR
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	JPY	JPY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	JPY  	JPY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	Jpy	JPY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	KRW	KRW
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	Krw	KRW
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	USD	USD
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	USD  	USD
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	Usd	USD
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	cny	CNY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	eur	EUR
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	jpy	JPY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	krw	KRW
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	usd	USD
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	달러	USD
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	대한민국 원	KRW
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	미국 달러	USD
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	엔	JPY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	원	KRW
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	위안	CNY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	유로	EUR
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	일본 엔	JPY
+ERP_A	BILL_DOC	BILL_CURR	currency_code	currency	중국 위안	CNY
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	 O	OVERDUE
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	 P	PAID
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	O	OVERDUE
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	O  	OVERDUE
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	OVERDUE	OVERDUE
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	P	PAID
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	P  	PAID
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	PAID	PAID
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	U	UNPAID
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	UNPAID	UNPAID
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	o	OVERDUE
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	p	PAID
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	u	UNPAID
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	수금	PAID
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	수금완료	PAID
+ERP_A	BILL_DOC	PAY_STAT_1	payment_status_code	payment_status	연체	OVERDUE
+ERP_A	VNDR_MST	NATN_CD	country_code	country	156	CN
+ERP_A	VNDR_MST	NATN_CD	country_code	country	704	VN
+ERP_A	VNDR_MST	NATN_CD	country_code	country	840	US
+ERP_A	VNDR_MST	NATN_CD	country_code	country	BR	BR
+ERP_A	VNDR_MST	NATN_CD	country_code	country	CN	CN
+ERP_A	VNDR_MST	NATN_CD	country_code	country	Cn	CN
+ERP_A	VNDR_MST	NATN_CD	country_code	country	DE	DE
+ERP_A	VNDR_MST	NATN_CD	country_code	country	De	DE
+ERP_A	VNDR_MST	NATN_CD	country_code	country	GB	GB
+ERP_A	VNDR_MST	NATN_CD	country_code	country	Gb	GB
+ERP_A	VNDR_MST	NATN_CD	country_code	country	IN	IN
+ERP_A	VNDR_MST	NATN_CD	country_code	country	India	IN
+ERP_A	VNDR_MST	NATN_CD	country_code	country	JP	JP
+ERP_A	VNDR_MST	NATN_CD	country_code	country	Japan	JP
+ERP_A	VNDR_MST	NATN_CD	country_code	country	Jp	JP
+ERP_A	VNDR_MST	NATN_CD	country_code	country	KR	KR
+ERP_A	VNDR_MST	NATN_CD	country_code	country	Kr	KR
+ERP_A	VNDR_MST	NATN_CD	country_code	country	MX	MX
+ERP_A	VNDR_MST	NATN_CD	country_code	country	Mexico	MX
+ERP_A	VNDR_MST	NATN_CD	country_code	country	Mx	MX
+ERP_A	VNDR_MST	NATN_CD	country_code	country	South Korea	KR
+ERP_A	VNDR_MST	NATN_CD	country_code	country	US	US
+ERP_A	VNDR_MST	NATN_CD	country_code	country	United States	US
+ERP_A	VNDR_MST	NATN_CD	country_code	country	VN	VN
+ERP_A	VNDR_MST	NATN_CD	country_code	country	VN  	VN
+ERP_A	VNDR_MST	NATN_CD	country_code	country	Vietnam	VN
+ERP_A	VNDR_MST	NATN_CD	country_code	country	Vn	VN
+ERP_A	VNDR_MST	NATN_CD	country_code	country	us	US
+ERP_A	VNDR_MST	NATN_CD	country_code	country	대한민국	KR
+ERP_A	VNDR_MST	NATN_CD	country_code	country	독일	DE
+ERP_A	VNDR_MST	NATN_CD	country_code	country	미국	US
+ERP_A	VNDR_MST	NATN_CD	country_code	country	브라질	BR
+ERP_A	VNDR_MST	NATN_CD	country_code	country	중국	CN
+ERP_A	VNDR_MST	NATN_CD	country_code	country	한국	KR
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	 Z000	PREPAID
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	30일 후 지급	NET30
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	60일 후 지급	NET60
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	NET30	NET30
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	NET60	NET60
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	PREPAID	PREPAID
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	Z000	PREPAID
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	Z030	NET30
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	Z030  	NET30
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	Z060	NET60
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	z000	PREPAID
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	z030	NET30
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	z060	NET60
+ERP_A	VNDR_MST	PAY_TERM	payment_terms_code	payment_terms	선급	PREPAID
+ERP_A	PO_HDR	USR_DEF_34	currency_code	currency	 USD	USD
+ERP_A	PO_HDR	USR_DEF_34	currency_code	currency	USD	USD
+ERP_A	PO_HDR	USR_DEF_34	currency_code	currency	USD  	USD
+ERP_A	PO_HDR	USR_DEF_34	currency_code	currency	Usd	USD
+ERP_A	PO_HDR	USR_DEF_34	currency_code	currency	usd	USD
+ERP_A	PO_HDR	USR_DEF_34	currency_code	currency	달러	USD
+ERP_A	PO_HDR	USR_DEF_34	currency_code	currency	미국 달러	USD
+ERP_A	PLNT_MST	NATNCD	country_code	country	DE	DE
+ERP_A	PLNT_MST	NATNCD	country_code	country	KR	KR
+ERP_A	PLNT_MST	NATNCD	country_code	country	US	US
+ERP_A	PLNT_MST	NATNCD	country_code	country	VN	VN
+ERP_A	PLNT_MST	SLS_ORG	sales_org_code	sales_org	1000	1000
+ERP_A	PLNT_MST	SLS_ORG	sales_org_code	sales_org	GL01	1000
+ERP_A	PLNT_MST	SLS_ORG	sales_org_code	sales_org	Gl01	1000
+ERP_A	PLNT_MST	SLS_ORG	sales_org_code	sales_org	KR01	2000
+ERP_A	PLNT_MST	SLS_ORG	sales_org_code	sales_org	국내 영업조직	2000
+ERP_B	TB_거래처	국가2	country_code	country	 한국	KR
+ERP_B	TB_거래처	국가2	country_code	country	076	BR
+ERP_B	TB_거래처	국가2	country_code	country	156	CN
+ERP_B	TB_거래처	국가2	country_code	country	410	KR
+ERP_B	TB_거래처	국가2	country_code	country	704	VN
+ERP_B	TB_거래처	국가2	country_code	country	840	US
+ERP_B	TB_거래처	국가2	country_code	country	BR	BR
+ERP_B	TB_거래처	국가2	country_code	country	Brazil	BR
+ERP_B	TB_거래처	국가2	country_code	country	CN	CN
+ERP_B	TB_거래처	국가2	country_code	country	China	CN
+ERP_B	TB_거래처	국가2	country_code	country	DE	DE
+ERP_B	TB_거래처	국가2	country_code	country	Germany	DE
+ERP_B	TB_거래처	국가2	country_code	country	India	IN
+ERP_B	TB_거래처	국가2	country_code	country	Japan	JP
+ERP_B	TB_거래처	국가2	country_code	country	KR	KR
+ERP_B	TB_거래처	국가2	country_code	country	MX	MX
+ERP_B	TB_거래처	국가2	country_code	country	Mexico	MX
+ERP_B	TB_거래처	국가2	country_code	country	South Korea	KR
+ERP_B	TB_거래처	국가2	country_code	country	US	US
+ERP_B	TB_거래처	국가2	country_code	country	United Kingdom	GB
+ERP_B	TB_거래처	국가2	country_code	country	United States	US
+ERP_B	TB_거래처	국가2	country_code	country	VN	VN
+ERP_B	TB_거래처	국가2	country_code	country	Vietnam	VN
+ERP_B	TB_거래처	국가2	country_code	country	대한민국	KR
+ERP_B	TB_거래처	국가2	country_code	country	독일	DE
+ERP_B	TB_거래처	국가2	country_code	country	독일 	DE
+ERP_B	TB_거래처	국가2	country_code	country	멕시코	MX
+ERP_B	TB_거래처	국가2	country_code	country	멕시코  	MX
+ERP_B	TB_거래처	국가2	country_code	country	미국	US
+ERP_B	TB_거래처	국가2	country_code	country	베트남	VN
+ERP_B	TB_거래처	국가2	country_code	country	브라질	BR
+ERP_B	TB_거래처	국가2	country_code	country	영국	GB
+ERP_B	TB_거래처	국가2	country_code	country	인도	IN
+ERP_B	TB_거래처	국가2	country_code	country	일본	JP
+ERP_B	TB_거래처	국가2	country_code	country	중국	CN
+ERP_B	TB_거래처	국가2	country_code	country	한국	KR
+ERP_B	TB_거래처	국가2	country_code	country	한국 	KR
+ERP_B	TB_거래처	국가2	country_code	country	한국  	KR
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	 중소기업	SMB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	E	ENT
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	ENT	ENT
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	Enterprise	ENT
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	P	PUB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	PUB	PUB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	Public Sector	PUB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	S	SMB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	SMB	SMB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	Small Business	SMB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	공공	PUB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	공공기관	PUB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	공공기관 	PUB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	공공기관  	PUB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	대기업	ENT
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	대기업 	ENT
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	대기업  	ENT
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	중소기업	SMB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	중소기업 	SMB
+ERP_B	TB_거래처	거래처유형	customer_segment_code	customer_segment	중소기업  	SMB
+ERP_B	TB_거래처	사용구분	active_yn	yn	0	N
+ERP_B	TB_거래처	사용구분	active_yn	yn	1	Y
+ERP_B	TB_거래처	사용구분	active_yn	yn	F	N
+ERP_B	TB_거래처	사용구분	active_yn	yn	N	N
+ERP_B	TB_거래처	사용구분	active_yn	yn	T	Y
+ERP_B	TB_거래처	사용구분	active_yn	yn	Y	Y
+ERP_B	TB_거래처	사용구분	active_yn	yn	false	N
+ERP_B	TB_거래처	사용구분	active_yn	yn	true	Y
+ERP_B	TB_거래처	사용구분	active_yn	yn	아니오	N
+ERP_B	TB_거래처	사용구분	active_yn	yn	예	Y
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	100	ELEC
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	200	MECH
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	300	CHEM
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	400	PACK
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	CHEM	CHEM
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	ELEC	ELEC
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	MECH	MECH
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	PACK	PACK
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	기계	MECH
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	기계부품	MECH
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	전자	ELEC
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	전자  	ELEC
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	전자부품	ELEC
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	포장	PACK
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	포장 	PACK
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	포장  	PACK
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	포장재	PACK
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	화학	CHEM
+ERP_B	TB_품목	품목군_임시	product_category_code	product_category	화학소재	CHEM
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	 개	EA
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	BOX	BOX
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	BX	BOX
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	EA	EA
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	KG	KG
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	KGM	KG
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	PCS	EA
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	개	EA
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	개 	EA
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	개  	EA
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	박스	BOX
+ERP_B	TB_품목	단위	unit_of_measure_code	uom	킬로그램	KG
+ERP_B	TB_품목	화폐	currency_code	currency	 달러	USD
+ERP_B	TB_품목	화폐	currency_code	currency	USD	USD
+ERP_B	TB_품목	화폐	currency_code	currency	달러	USD
+ERP_B	TB_품목	화폐	currency_code	currency	달러 	USD
+ERP_B	TB_품목	화폐	currency_code	currency	달러  	USD
+ERP_B	TB_품목	화폐	currency_code	currency	미국 달러	USD
+ERP_B	TB_수주	진행상태	order_status_code	order_status	 접수	OPEN
+ERP_B	TB_수주	진행상태	order_status_code	order_status	 청구	INVOICED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	 출하	SHIPPED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	 취소	CANCELLED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	 확정	CONFIRMED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	10	OPEN
+ERP_B	TB_수주	진행상태	order_status_code	order_status	20	CONFIRMED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	30	SHIPPED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	40	INVOICED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	90	CANCELLED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	CANCELLED	CANCELLED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	CONFIRMED	CONFIRMED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	INVOICED	INVOICED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	OPEN	OPEN
+ERP_B	TB_수주	진행상태	order_status_code	order_status	SHIPPED	SHIPPED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	접수	OPEN
+ERP_B	TB_수주	진행상태	order_status_code	order_status	접수 	OPEN
+ERP_B	TB_수주	진행상태	order_status_code	order_status	접수  	OPEN
+ERP_B	TB_수주	진행상태	order_status_code	order_status	청구	INVOICED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	청구 	INVOICED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	청구  	INVOICED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	청구완료	INVOICED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	출하	SHIPPED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	출하 	SHIPPED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	출하  	SHIPPED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	취소	CANCELLED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	취소 	CANCELLED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	취소  	CANCELLED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	확정	CONFIRMED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	확정 	CONFIRMED
+ERP_B	TB_수주	진행상태	order_status_code	order_status	확정  	CONFIRMED
+ERP_B	TB_수주	화폐	currency_code	currency	 달러	USD
+ERP_B	TB_수주	화폐	currency_code	currency	 원	KRW
+ERP_B	TB_수주	화폐	currency_code	currency	 위안	CNY
+ERP_B	TB_수주	화폐	currency_code	currency	CNY	CNY
+ERP_B	TB_수주	화폐	currency_code	currency	EUR	EUR
+ERP_B	TB_수주	화폐	currency_code	currency	JPY	JPY
+ERP_B	TB_수주	화폐	currency_code	currency	KRW	KRW
+ERP_B	TB_수주	화폐	currency_code	currency	USD	USD
+ERP_B	TB_수주	화폐	currency_code	currency	달러	USD
+ERP_B	TB_수주	화폐	currency_code	currency	달러 	USD
+ERP_B	TB_수주	화폐	currency_code	currency	달러  	USD
+ERP_B	TB_수주	화폐	currency_code	currency	대한민국 원	KRW
+ERP_B	TB_수주	화폐	currency_code	currency	미국 달러	USD
+ERP_B	TB_수주	화폐	currency_code	currency	엔	JPY
+ERP_B	TB_수주	화폐	currency_code	currency	원	KRW
+ERP_B	TB_수주	화폐	currency_code	currency	원 	KRW
+ERP_B	TB_수주	화폐	currency_code	currency	원  	KRW
+ERP_B	TB_수주	화폐	currency_code	currency	위안	CNY
+ERP_B	TB_수주	화폐	currency_code	currency	위안 	CNY
+ERP_B	TB_수주	화폐	currency_code	currency	유로	EUR
+ERP_B	TB_수주	화폐	currency_code	currency	유로  	EUR
+ERP_B	TB_수주	화폐	currency_code	currency	일본 엔	JPY
+ERP_B	TB_수주	화폐	currency_code	currency	중국 위안	CNY
+ERP_B	TB_수주	관리항목14	sales_org_code	sales_org	 국내	2000
+ERP_B	TB_수주	관리항목14	sales_org_code	sales_org	2000	2000
+ERP_B	TB_수주	관리항목14	sales_org_code	sales_org	B	2000
+ERP_B	TB_수주	관리항목14	sales_org_code	sales_org	KR01	2000
+ERP_B	TB_수주	관리항목14	sales_org_code	sales_org	국내	2000
+ERP_B	TB_수주	관리항목14	sales_org_code	sales_org	국내 	2000
+ERP_B	TB_수주	관리항목14	sales_org_code	sales_org	국내  	2000
+ERP_B	TB_수주	관리항목14	sales_org_code	sales_org	국내 영업조직	2000
+ERP_B	TB_세금계산서	화폐	currency_code	currency	 달러	USD
+ERP_B	TB_세금계산서	화폐	currency_code	currency	 원	KRW
+ERP_B	TB_세금계산서	화폐	currency_code	currency	 유로	EUR
+ERP_B	TB_세금계산서	화폐	currency_code	currency	CNY	CNY
+ERP_B	TB_세금계산서	화폐	currency_code	currency	EUR	EUR
+ERP_B	TB_세금계산서	화폐	currency_code	currency	JPY	JPY
+ERP_B	TB_세금계산서	화폐	currency_code	currency	KRW	KRW
+ERP_B	TB_세금계산서	화폐	currency_code	currency	USD	USD
+ERP_B	TB_세금계산서	화폐	currency_code	currency	달러	USD
+ERP_B	TB_세금계산서	화폐	currency_code	currency	달러 	USD
+ERP_B	TB_세금계산서	화폐	currency_code	currency	달러  	USD
+ERP_B	TB_세금계산서	화폐	currency_code	currency	대한민국 원	KRW
+ERP_B	TB_세금계산서	화폐	currency_code	currency	미국 달러	USD
+ERP_B	TB_세금계산서	화폐	currency_code	currency	엔	JPY
+ERP_B	TB_세금계산서	화폐	currency_code	currency	엔 	JPY
+ERP_B	TB_세금계산서	화폐	currency_code	currency	원	KRW
+ERP_B	TB_세금계산서	화폐	currency_code	currency	원 	KRW
+ERP_B	TB_세금계산서	화폐	currency_code	currency	원  	KRW
+ERP_B	TB_세금계산서	화폐	currency_code	currency	위안	CNY
+ERP_B	TB_세금계산서	화폐	currency_code	currency	위안 	CNY
+ERP_B	TB_세금계산서	화폐	currency_code	currency	유로	EUR
+ERP_B	TB_세금계산서	화폐	currency_code	currency	유로 	EUR
+ERP_B	TB_세금계산서	화폐	currency_code	currency	일본 엔	JPY
+ERP_B	TB_세금계산서	화폐	currency_code	currency	중국 위안	CNY
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	 수금	PAID
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	 연체	OVERDUE
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	O	OVERDUE
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	OVERDUE	OVERDUE
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	P	PAID
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	PAID	PAID
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	U	UNPAID
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	미수	UNPAID
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	수금	PAID
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	수금 	PAID
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	수금  	PAID
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	수금완료	PAID
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	연체	OVERDUE
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	연체 	OVERDUE
+ERP_B	TB_세금계산서	수금상태_1	payment_status_code	payment_status	연체  	OVERDUE
+ERP_B	TB_창고	국가	country_code	country	410	KR
+ERP_B	TB_창고	국가	country_code	country	독일	DE
+ERP_B	TB_창고	국가	country_code	country	미국	US
+ERP_B	TB_창고	국가	country_code	country	베트남	VN
+ERP_B	TB_창고	국가	country_code	country	한국	KR
+ERP_B	TB_창고	영업구분	sales_org_code	sales_org	2000	2000
+ERP_B	TB_창고	영업구분	sales_org_code	sales_org	국내	2000
+ERP_B	TB_창고	영업구분	sales_org_code	sales_org	글로벌 영업조직	1000
+ERP_B	TB_창고	영업구분	sales_org_code	sales_org	해외	1000
+CRM	Account	X_BillingCountry	country_code	country	 Germany	DE
+CRM	Account	X_BillingCountry	country_code	country	 Japan	JP
+CRM	Account	X_BillingCountry	country_code	country	 South Korea	KR
+CRM	Account	X_BillingCountry	country_code	country	 United Kingdom	GB
+CRM	Account	X_BillingCountry	country_code	country	 United States	US
+CRM	Account	X_BillingCountry	country_code	country	076	BR
+CRM	Account	X_BillingCountry	country_code	country	156	CN
+CRM	Account	X_BillingCountry	country_code	country	276	DE
+CRM	Account	X_BillingCountry	country_code	country	356	IN
+CRM	Account	X_BillingCountry	country_code	country	392	JP
+CRM	Account	X_BillingCountry	country_code	country	410	KR
+CRM	Account	X_BillingCountry	country_code	country	484	MX
+CRM	Account	X_BillingCountry	country_code	country	704	VN
+CRM	Account	X_BillingCountry	country_code	country	826	GB
+CRM	Account	X_BillingCountry	country_code	country	840	US
+CRM	Account	X_BillingCountry	country_code	country	BR	BR
+CRM	Account	X_BillingCountry	country_code	country	Brazil	BR
+CRM	Account	X_BillingCountry	country_code	country	CN	CN
+CRM	Account	X_BillingCountry	country_code	country	China	CN
+CRM	Account	X_BillingCountry	country_code	country	China  	CN
+CRM	Account	X_BillingCountry	country_code	country	DE	DE
+CRM	Account	X_BillingCountry	country_code	country	GB	GB
+CRM	Account	X_BillingCountry	country_code	country	Germany	DE
+CRM	Account	X_BillingCountry	country_code	country	IN	IN
+CRM	Account	X_BillingCountry	country_code	country	India	IN
+CRM	Account	X_BillingCountry	country_code	country	JP	JP
+CRM	Account	X_BillingCountry	country_code	country	Japan	JP
+CRM	Account	X_BillingCountry	country_code	country	Japan  	JP
+CRM	Account	X_BillingCountry	country_code	country	KR	KR
+CRM	Account	X_BillingCountry	country_code	country	MX	MX
+CRM	Account	X_BillingCountry	country_code	country	Mexico	MX
+CRM	Account	X_BillingCountry	country_code	country	South Korea	KR
+CRM	Account	X_BillingCountry	country_code	country	South Korea  	KR
+CRM	Account	X_BillingCountry	country_code	country	South korea	KR
+CRM	Account	X_BillingCountry	country_code	country	US	US
+CRM	Account	X_BillingCountry	country_code	country	United Kingdom	GB
+CRM	Account	X_BillingCountry	country_code	country	United Kingdom  	GB
+CRM	Account	X_BillingCountry	country_code	country	United States	US
+CRM	Account	X_BillingCountry	country_code	country	United kingdom	GB
+CRM	Account	X_BillingCountry	country_code	country	United states	US
+CRM	Account	X_BillingCountry	country_code	country	VN	VN
+CRM	Account	X_BillingCountry	country_code	country	Vietnam	VN
+CRM	Account	X_BillingCountry	country_code	country	brazil	BR
+CRM	Account	X_BillingCountry	country_code	country	china	CN
+CRM	Account	X_BillingCountry	country_code	country	germany	DE
+CRM	Account	X_BillingCountry	country_code	country	india	IN
+CRM	Account	X_BillingCountry	country_code	country	japan	JP
+CRM	Account	X_BillingCountry	country_code	country	mexico	MX
+CRM	Account	X_BillingCountry	country_code	country	south korea	KR
+CRM	Account	X_BillingCountry	country_code	country	united kingdom	GB
+CRM	Account	X_BillingCountry	country_code	country	united states	US
+CRM	Account	X_BillingCountry	country_code	country	vietnam	VN
+CRM	Account	X_BillingCountry	country_code	country	대한민국	KR
+CRM	Account	X_BillingCountry	country_code	country	독일	DE
+CRM	Account	X_BillingCountry	country_code	country	멕시코	MX
+CRM	Account	X_BillingCountry	country_code	country	미국	US
+CRM	Account	X_BillingCountry	country_code	country	베트남	VN
+CRM	Account	X_BillingCountry	country_code	country	브라질	BR
+CRM	Account	X_BillingCountry	country_code	country	영국	GB
+CRM	Account	X_BillingCountry	country_code	country	인도	IN
+CRM	Account	X_BillingCountry	country_code	country	일본	JP
+CRM	Account	X_BillingCountry	country_code	country	중국	CN
+CRM	Account	X_BillingCountry	country_code	country	한국	KR
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	 Enterprise	ENT
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	 Public Sector	PUB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	 Small Business	SMB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	E	ENT
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	ENT	ENT
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	Enterprise	ENT
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	Enterprise  	ENT
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	P	PUB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	PUB	PUB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	Public Sector	PUB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	Public sector	PUB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	S	SMB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	SMB	SMB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	Small Business	SMB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	Small Business  	SMB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	Small business	SMB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	enterprise	ENT
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	public sector	PUB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	small business	SMB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	공공	PUB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	공공기관	PUB
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	대기업	ENT
+CRM	Account	Sgmnt__c	customer_segment_code	customer_segment	중소기업	SMB
+CRM	Account	IsActive	active_yn	yn	0	N
+CRM	Account	IsActive	active_yn	yn	1	Y
+CRM	Account	IsActive	active_yn	yn	F	N
+CRM	Account	IsActive	active_yn	yn	False	N
+CRM	Account	IsActive	active_yn	yn	N	N
+CRM	Account	IsActive	active_yn	yn	T	Y
+CRM	Account	IsActive	active_yn	yn	True	Y
+CRM	Account	IsActive	active_yn	yn	Y	Y
+CRM	Account	IsActive	active_yn	yn	false	N
+CRM	Account	IsActive	active_yn	yn	true	Y
+CRM	Account	IsActive	active_yn	yn	아니오	N
+CRM	Account	IsActive	active_yn	yn	예	Y
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	 Closed Lost	LOST
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	 Closed Won	WON
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	 Negotiation/Review	NEGOTIATION
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	 Proposal/Price Quote	PROPOSAL
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	 Prospecting	PROSPECT
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Closed Lost	LOST
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Closed Lost  	LOST
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Closed Won	WON
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Closed Won  	WON
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Closed lost	LOST
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Closed won	WON
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	LOST	LOST
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	NEGOTIATION	NEGOTIATION
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Negotiation/Review	NEGOTIATION
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Negotiation/Review  	NEGOTIATION
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Negotiation/review	NEGOTIATION
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	PROPOSAL	PROPOSAL
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	PROSPECT	PROSPECT
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Proposal/Price Quote	PROPOSAL
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Proposal/Price Quote  	PROPOSAL
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Proposal/price quote	PROPOSAL
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Prospecting	PROSPECT
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	Prospecting  	PROSPECT
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	WON	WON
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	closed lost	LOST
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	closed won	WON
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	negotiation/review	NEGOTIATION
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	proposal/price quote	PROPOSAL
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	prospecting	PROSPECT
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	발굴	PROSPECT
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	수주	WON
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	실주	LOST
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	제안	PROPOSAL
+CRM	Opportunity	StageName	opportunity_stage_code	opportunity_stage	협상	NEGOTIATION
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	 CNY	CNY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	 EUR	EUR
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	 JPY	JPY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	 KRW	KRW
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	 USD	USD
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	CNY	CNY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	CNY  	CNY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	Cny	CNY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	EUR	EUR
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	EUR  	EUR
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	Eur	EUR
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	JPY	JPY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	JPY  	JPY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	Jpy	JPY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	KRW	KRW
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	KRW  	KRW
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	Krw	KRW
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	USD	USD
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	USD  	USD
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	Usd	USD
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	cny	CNY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	eur	EUR
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	jpy	JPY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	krw	KRW
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	usd	USD
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	달러	USD
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	대한민국 원	KRW
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	미국 달러	USD
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	엔	JPY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	원	KRW
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	위안	CNY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	유로	EUR
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	일본 엔	JPY
+CRM	Opportunity	CurrencyIsoCode	currency_code	currency	중국 위안	CNY
+SCM	loc_master	cntry_no	country_code	country	276  	DE
+SCM	loc_master	cntry_no	country_code	country	410	KR
+SCM	loc_master	cntry_no	country_code	country	410 	KR
+SCM	loc_master	cntry_no	country_code	country	704	VN
+SCM	loc_master	cntry_no	country_code	country	840	US
+SCM	loc_master	cntry_no	country_code	country	대한민국	KR
+SCM	loc_master	src_sys	sales_org_code	sales_org	2000	2000
+SCM	loc_master	src_sys	sales_org_code	sales_org	A	1000
+SCM	loc_master	src_sys	sales_org_code	sales_org	B	2000
+SCM	loc_master	src_sys	sales_org_code	sales_org	KR01	2000
+SCM	loc_master	src_sys	sales_org_code	sales_org	a	1000
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	 PCS	EA
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	BOX	BOX
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	BX	BOX
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	BX  	BOX
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	Bx	BOX
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	EA	EA
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	KG	KG
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	KGM	KG
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	Kgm	KG
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	PCS	EA
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	Pcs	EA
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	bx	BOX
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	kgm	KG
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	pcs	EA
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	개	EA
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	박스	BOX
+SCM	sku_master	sku_uom	unit_of_measure_code	uom	킬로그램	KG
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	 1	PLANNED
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	 2	IN_TRANSIT
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	 3	DELIVERED
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	1	PLANNED
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	1 	PLANNED
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	1  	PLANNED
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	2	IN_TRANSIT
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	2 	IN_TRANSIT
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	2  	IN_TRANSIT
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	3	DELIVERED
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	3 	DELIVERED
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	3  	DELIVERED
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	DELIVERED	DELIVERED
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	IN_TRANSIT	IN_TRANSIT
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	PLANNED	PLANNED
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	배송완료	DELIVERED
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	배송중	IN_TRANSIT
+SCM	wms_shipment	shpstat	delivery_status_code	delivery_status	출하예정	PLANNED
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	 CR-01	CARR01
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	 CR-02	CARR02
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	 CR-03	CARR03
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	 CR-04	CARR04
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CARR01	CARR01
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CARR02	CARR02
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CARR03	CARR03
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CARR04	CARR04
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CR-01	CARR01
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CR-01  	CARR01
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CR-02	CARR02
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CR-02  	CARR02
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CR-03	CARR03
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CR-03  	CARR03
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CR-04	CARR04
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	CR-04  	CARR04
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	Cr-01	CARR01
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	Cr-02	CARR02
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	Cr-03	CARR03
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	Cr-04	CARR04
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	cr-01	CARR01
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	cr-02	CARR02
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	cr-03	CARR03
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	cr-04	CARR04
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	운송사1	CARR01
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	운송사2	CARR02
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	운송사3	CARR03
+SCM	wms_shipment	carr_TMP	carrier_code	carrier	운송사4	CARR04

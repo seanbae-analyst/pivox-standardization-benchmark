@@ -1,0 +1,7 @@
+{"t": 1796721551.7305284, "err": null, "used": 189}
+{"t": 1796721560.2284687, "err": null, "used": 234}
+{"t": 1796721570.4864295, "err": null, "used": 285}
+{"t": 1796721583.5982692, "err": "no such column: customer_id", "used": 296}
+{"t": 1796721596.0273304, "err": "ambiguous column name: currency_code", "used": 310}
+{"t": 1796721607.8159173, "err": null, "used": 390}
+{"t": 1796721614.2630107, "err": null, "used": 428}

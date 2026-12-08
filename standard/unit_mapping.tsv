@@ -1,0 +1,8 @@
+system	table	local_column	standard_term	unit	multiply_by
+ERP_B	TB_거래처	여신한도_임시	credit_limit_amount	thousand	1000
+ERP_B	TB_품목	예비9	list_price_amount	thousand	1000
+ERP_B	TB_수주	수주금액	total_net_amount	thousand	1000
+ERP_B	TB_수주상세	단가	unit_price_amount	thousand	1000
+ERP_B	TB_수주상세	금액	net_amount	thousand	1000
+ERP_B	TB_세금계산서	공급가액(구)	invoice_amount	thousand	1000
+ERP_B	TB_세금계산서	부가세	tax_amount	thousand	1000

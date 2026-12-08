@@ -1,0 +1,74 @@
+{
+ "haiku_A": {
+  "acc": 96.7,
+  "correct": 58,
+  "n": 60,
+  "queries": 267.5,
+  "sec": 844,
+  "ctx": 344972
+ },
+ "haiku_B": {
+  "acc": 88.3,
+  "correct": 53,
+  "n": 60,
+  "queries": 189.0,
+  "sec": 582,
+  "ctx": 316668
+ },
+ "haiku_D": {
+  "acc": 100.0,
+  "correct": 60,
+  "n": 60,
+  "queries": 66.0,
+  "sec": 104,
+  "ctx": 114095
+ },
+ "sonnet_A": {
+  "acc": 100.0,
+  "correct": 60,
+  "n": 60,
+  "queries": 317.0,
+  "sec": 485,
+  "ctx": 233968
+ },
+ "sonnet_B": {
+  "acc": 98.3,
+  "correct": 59,
+  "n": 60,
+  "queries": 316.5,
+  "sec": 532,
+  "ctx": 245336
+ },
+ "sonnet_D": {
+  "acc": 100.0,
+  "correct": 60,
+  "n": 60,
+  "queries": 43.0,
+  "sec": 46,
+  "ctx": 98500
+ },
+ "opus_A": {
+  "acc": 100.0,
+  "correct": 60,
+  "n": 60,
+  "queries": 202.0,
+  "sec": 437,
+  "ctx": 211343
+ },
+ "opus_B": {
+  "acc": 100.0,
+  "correct": 60,
+  "n": 60,
+  "queries": 221.5,
+  "sec": 415,
+  "ctx": 224327
+ },
+ "opus_D": {
+  "acc": 100.0,
+  "correct": 60,
+  "n": 60,
+  "queries": 61.5,
+  "sec": 75,
+  "ctx": 100925
+ }
+}

@@ -1,0 +1,126 @@
+{
+  "generator": "pivox-esdg 0.4",
+  "note": "100% synthetic. No real company data. Any resemblance is coincidental.",
+  "config": {
+    "seed": 77,
+    "n_customers": 2000,
+    "n_products": 400,
+    "n_vendors": 120,
+    "orders_per_customer": 8.0,
+    "start_date": "2024-01-01",
+    "end_date": "2025-12-31",
+    "nonstandard_name_rate": 1.0,
+    "name_noise_rate": 0.35,
+    "name_variant_rate": 0.5,
+    "nonstandard_code_rate": 1.0,
+    "code_variant_rate": 0.25,
+    "quality_error_rate": 0.05,
+    "error_clustering": 0.6,
+    "error_mix": {
+      "whitespace_case": 1.0,
+      "date_format": 1.0,
+      "duplicate_row": 0.5,
+      "typo": 0.5
+    },
+    "n_extra_tables": 600,
+    "trap_table_rate": 0.5,
+    "code_table_rate": 0.3,
+    "unit_scale_rate": 0.5,
+    "n_biz_qa": 0,
+    "n_fields": 0,
+    "sample_min": 10,
+    "sample_max": 100,
+    "dm_minor_rate": 0.35,
+    "dm_variant_rate": 0.1,
+    "dm_misused_rate": 0.08,
+    "dm_nodomain_rate": 0.07,
+    "rec_top1_accuracy": 0.7,
+    "rec_multi_rate": 0.3,
+    "n_qa": 200,
+    "sample_size": 100
+  },
+  "systems": {
+    "ERP_A": "글로벌 ERP - 영문 대문자 약어 컬럼, YYYYMMDD",
+    "ERP_B": "국내 레거시 ERP - 한글 컬럼, YYYY.MM.DD, 한글 코드값",
+    "CRM": "CRM - CamelCase/커스텀 필드(__c), MM/DD/YYYY, 영문 라벨 코드",
+    "SCM": "SCM/WMS - 소문자 약어, YYYY/MM/DD, 숫자 코드"
+  },
+  "row_counts": {
+    "standardized": {
+      "customer": 2000,
+      "product": 400,
+      "vendor": 120,
+      "plant": 6,
+      "sales_order": 16000,
+      "sales_order_item": 38266,
+      "delivery": 37750,
+      "invoice": 9945,
+      "opportunity": 15803,
+      "purchase_order": 4848,
+      "inventory": 2400
+    },
+    "local": {
+      "ERP_A.CUST_MST": 1348,
+      "ERP_A.MATL_MST": 409,
+      "ERP_A.SO_HDR": 10179,
+      "ERP_A.SO_ITM": 24312,
+      "ERP_A.BILL_DOC": 6411,
+      "ERP_A.VNDR_MST": 124,
+      "ERP_A.PO_HDR": 4976,
+      "ERP_A.PLNT_MST": 6,
+      "ERP_B.TB_거래처": 953,
+      "ERP_B.TB_품목": 410,
+      "ERP_B.TB_수주": 6206,
+      "ERP_B.TB_수주상세": 14919,
+      "ERP_B.TB_세금계산서": 3794,
+      "ERP_B.TB_창고": 6,
+      "CRM.Account": 2039,
+      "CRM.Opportunity": 16196,
+      "SCM.loc_master": 6,
+      "SCM.sku_master": 413,
+      "SCM.wms_shipment": 38687,
+      "SCM.wms_inventory": 2461
+    }
+  },
+  "injected_errors": {
+    "code_variant": 51737,
+    "date_format": 8913,
+    "whitespace_case": 3984,
+    "duplicate_row": 3261,
+    "typo": 257
+  },
+  "errors_in_hotspot_share": 0.5866,
+  "clean_rule_violations": 0,
+  "qa_counts": {
+    "schema_mapping": 37,
+    "join": 32,
+    "cross_system": 32,
+    "aggregation": 28,
+    "data_quality": 24,
+    "lookup": 24,
+    "code_mapping": 21,
+    "entity_resolution": 2
+  },
+  "landscape": {
+    "core_tables": 20,
+    "extra_tables": 604,
+    "total_columns": 4034,
+    "roles": {
+      "other": 300,
+      "backup": 100,
+      "history": 99,
+      "interface": 91,
+      "core": 20,
+      "mart": 10,
+      "code_table": 4
+    },
+    "amount_columns_in_thousands": 7
+  },
+  "biz_qa_counts": {},
+  "domain_benchmark": {
+    "domains": 94,
+    "fields": 0,
+    "samples": 0,
+    "categories": {}
+  }
+}

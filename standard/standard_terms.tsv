@@ -1,0 +1,54 @@
+standard_term	standard_term_ko	abbreviation	domain	domain_ko	data_type	format_rule	code_group	allowed_values	description
+customer_id	고객식별자	CUST_ID	ID	식별자	VARCHAR(20)	영문 대문자 접두어 + 일련번호			전사 공통 고객 식별자
+customer_name	고객명	CUST_NM	NAME	명칭	VARCHAR(200)	자유 텍스트			고객(거래처)의 공식 명칭
+country_code	국가코드	CTRY_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	country	KR, US, JP, CN, DE, VN, IN, GB, MX, BR	ISO 3166-1 alpha-2 국가코드
+customer_segment_code	고객세그먼트코드	CUST_SEG_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	customer_segment	ENT, SMB, PUB	고객 규모/유형 구분
+credit_limit_amount	여신한도금액	CR_LMT_AMT	AMOUNT	금액	DECIMAL(18,2)	0 이상, 통화코드와 함께 사용			고객 여신 한도 (USD 기준)
+business_registration_number	사업자등록번호	BIZ_REG_NO	NO	번호	VARCHAR(30)	자유 형식 번호			사업자 등록번호 (합성값)
+created_date	생성일자	CRT_DT	DATE	일자	DATE	YYYY-MM-DD			레코드 최초 등록 일자
+active_yn	사용여부	ACTV_YN	YN	여부	CHAR(1)	Y/N	yn	Y, N	현재 사용(활성) 여부
+last_modified_date	최종수정일자	LAST_MOD_DT	DATE	일자	DATE	YYYY-MM-DD			레코드 최종 변경 일자
+product_id	제품식별자	PROD_ID	ID	식별자	VARCHAR(20)	영문 대문자 접두어 + 일련번호			전사 공통 제품 식별자
+product_name	제품명	PROD_NM	NAME	명칭	VARCHAR(200)	자유 텍스트			제품 명칭
+product_category_code	제품분류코드	PROD_CAT_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	product_category	ELEC, MECH, CHEM, PACK	제품 대분류
+unit_of_measure_code	단위코드	UOM_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	uom	EA, KG, BOX	기본 수량 단위
+list_price_amount	표준단가금액	LIST_PRC_AMT	AMOUNT	금액	DECIMAL(18,2)	0 이상, 통화코드와 함께 사용			제품 표준 판매 단가
+currency_code	통화코드	CURR_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	currency	KRW, USD, JPY, CNY, EUR	ISO 4217 통화코드
+default_vendor_id	기본공급업체식별자	DFLT_VNDR_ID	ID	식별자	VARCHAR(20)	영문 대문자 접두어 + 일련번호			제품의 기본 공급업체
+vendor_id	공급업체식별자	VNDR_ID	ID	식별자	VARCHAR(20)	영문 대문자 접두어 + 일련번호			전사 공통 공급업체 식별자
+vendor_name	공급업체명	VNDR_NM	NAME	명칭	VARCHAR(200)	자유 텍스트			공급업체 명칭
+payment_terms_code	지급조건코드	PAY_TERM_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	payment_terms	NET30, NET60, PREPAID	대금 지급 조건
+plant_id	플랜트식별자	PLNT_ID	ID	식별자	VARCHAR(20)	영문 대문자 접두어 + 일련번호			공장/물류센터 식별자
+plant_name	플랜트명	PLNT_NM	NAME	명칭	VARCHAR(200)	자유 텍스트			공장/물류센터 명칭
+sales_order_id	판매주문식별자	SO_ID	ID	식별자	VARCHAR(20)	영문 대문자 접두어 + 일련번호			전사 공통 판매주문 식별자
+order_date	주문일자	ORD_DT	DATE	일자	DATE	YYYY-MM-DD			판매주문 접수 일자
+order_status_code	주문상태코드	ORD_STAT_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	order_status	OPEN, CONFIRMED, SHIPPED, INVOICED, CANCELLED	판매주문 진행 상태
+sales_org_code	영업조직코드	SLS_ORG_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	sales_org	1000, 2000	주문을 처리하는 영업조직
+total_net_amount	총순매출금액	TOT_NET_AMT	AMOUNT	금액	DECIMAL(18,2)	0 이상, 통화코드와 함께 사용			주문 품목 순금액 합계
+order_line_number	주문품목번호	ORD_LINE_NO	QTY	수량	INTEGER	0 이상 정수			주문 내 품목 순번
+order_quantity	주문수량	ORD_QTY	QTY	수량	INTEGER	0 이상 정수			주문 품목 수량
+unit_price_amount	판매단가금액	UNIT_PRC_AMT	AMOUNT	금액	DECIMAL(18,2)	0 이상, 통화코드와 함께 사용			주문 통화 기준 판매 단가
+discount_rate	할인율	DISC_RT	RATE	비율	DECIMAL(5,4)	0~1			품목 할인율 (0~1)
+net_amount	순매출금액	NET_AMT	AMOUNT	금액	DECIMAL(18,2)	0 이상, 통화코드와 함께 사용			수량 x 단가 x (1-할인율)
+delivery_id	출하식별자	DLVR_ID	ID	식별자	VARCHAR(20)	영문 대문자 접두어 + 일련번호			출하(배송) 문서 식별자
+shipped_quantity	출하수량	SHIP_QTY	QTY	수량	INTEGER	0 이상 정수			출하 수량
+ship_date	출하일자	SHIP_DT	DATE	일자	DATE	YYYY-MM-DD			출하(예정) 일자
+delivery_date	배송완료일자	DLVR_DT	DATE	일자	DATE	YYYY-MM-DD			고객 인도 완료 일자
+delivery_status_code	배송상태코드	DLVR_STAT_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	delivery_status	PLANNED, IN_TRANSIT, DELIVERED	출하/배송 진행 상태
+carrier_code	운송사코드	CARR_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	carrier	CARR01, CARR02, CARR03, CARR04	운송사 구분
+invoice_id	인보이스식별자	INV_ID	ID	식별자	VARCHAR(20)	영문 대문자 접두어 + 일련번호			청구 문서 식별자
+invoice_date	청구일자	INV_DT	DATE	일자	DATE	YYYY-MM-DD			청구 문서 발행 일자
+invoice_amount	청구금액	INV_AMT	AMOUNT	금액	DECIMAL(18,2)	0 이상, 통화코드와 함께 사용			청구 공급가액
+tax_amount	세액	TAX_AMT	AMOUNT	금액	DECIMAL(18,2)	0 이상, 통화코드와 함께 사용			청구 세액
+payment_due_date	지급기한일자	PAY_DUE_DT	DATE	일자	DATE	YYYY-MM-DD			대금 지급 기한
+payment_status_code	수금상태코드	PAY_STAT_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	payment_status	UNPAID, PAID, OVERDUE	청구 대금 수금 상태
+purchase_order_id	구매주문식별자	PO_ID	ID	식별자	VARCHAR(20)	영문 대문자 접두어 + 일련번호			구매주문 식별자
+purchase_quantity	구매수량	PO_QTY	QTY	수량	INTEGER	0 이상 정수			구매주문 수량
+purchase_order_date	구매주문일자	PO_DT	DATE	일자	DATE	YYYY-MM-DD			구매주문 발행 일자
+unit_cost_amount	구매단가금액	UNIT_CST_AMT	AMOUNT	금액	DECIMAL(18,2)	0 이상, 통화코드와 함께 사용			구매 단가 (USD)
+on_hand_quantity	현재고수량	OH_QTY	QTY	수량	INTEGER	0 이상 정수			스냅샷 시점 가용 재고
+snapshot_date	스냅샷일자	SNAP_DT	DATE	일자	DATE	YYYY-MM-DD			재고 스냅샷 기준 일자
+opportunity_id	영업기회식별자	OPPT_ID	ID	식별자	VARCHAR(20)	영문 대문자 접두어 + 일련번호			CRM 영업기회 식별자
+opportunity_stage_code	영업기회단계코드	OPPT_STG_CD	CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용	opportunity_stage	PROSPECT, PROPOSAL, NEGOTIATION, WON, LOST	영업기회 진행 단계
+expected_amount	예상금액	EXPT_AMT	AMOUNT	금액	DECIMAL(18,2)	0 이상, 통화코드와 함께 사용			영업기회 예상 수주 금액
+opportunity_close_date	영업기회종료일자	OPPT_CLS_DT	DATE	일자	DATE	YYYY-MM-DD			영업기회 종료(예정) 일자

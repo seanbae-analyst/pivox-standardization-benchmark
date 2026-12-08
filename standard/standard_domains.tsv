@@ -1,0 +1,10 @@
+domain	domain_ko	data_type	format_rule
+ID	식별자	VARCHAR(20)	영문 대문자 접두어 + 일련번호
+NAME	명칭	VARCHAR(200)	자유 텍스트
+CODE	코드	VARCHAR(20)	표준 코드집합 값만 허용
+DATE	일자	DATE	YYYY-MM-DD
+AMOUNT	금액	DECIMAL(18,2)	0 이상, 통화코드와 함께 사용
+QTY	수량	INTEGER	0 이상 정수
+RATE	비율	DECIMAL(5,4)	0~1
+YN	여부	CHAR(1)	Y/N
+NO	번호	VARCHAR(30)	자유 형식 번호

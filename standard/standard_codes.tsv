@@ -1,0 +1,53 @@
+code_group	standard_code	standard_code_name_ko
+country	KR	대한민국
+country	US	미국
+country	JP	일본
+country	CN	중국
+country	DE	독일
+country	VN	베트남
+country	IN	인도
+country	GB	영국
+country	MX	멕시코
+country	BR	브라질
+currency	KRW	대한민국 원
+currency	USD	미국 달러
+currency	JPY	일본 엔
+currency	CNY	중국 위안
+currency	EUR	유로
+customer_segment	ENT	대기업
+customer_segment	SMB	중소기업
+customer_segment	PUB	공공
+order_status	OPEN	접수
+order_status	CONFIRMED	확정
+order_status	SHIPPED	출하
+order_status	INVOICED	청구완료
+order_status	CANCELLED	취소
+payment_status	UNPAID	미수
+payment_status	PAID	수금완료
+payment_status	OVERDUE	연체
+uom	EA	개
+uom	KG	킬로그램
+uom	BOX	박스
+product_category	ELEC	전자부품
+product_category	MECH	기계부품
+product_category	CHEM	화학소재
+product_category	PACK	포장재
+payment_terms	NET30	30일 후 지급
+payment_terms	NET60	60일 후 지급
+payment_terms	PREPAID	선급
+sales_org	1000	글로벌 영업조직
+sales_org	2000	국내 영업조직
+delivery_status	PLANNED	출하예정
+delivery_status	IN_TRANSIT	배송중
+delivery_status	DELIVERED	배송완료
+opportunity_stage	PROSPECT	발굴
+opportunity_stage	PROPOSAL	제안
+opportunity_stage	NEGOTIATION	협상
+opportunity_stage	WON	수주
+opportunity_stage	LOST	실주
+carrier	CARR01	운송사1
+carrier	CARR02	운송사2
+carrier	CARR03	운송사3
+carrier	CARR04	운송사4
+yn	Y	예
+yn	N	아니오
